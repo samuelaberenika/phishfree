@@ -11,6 +11,9 @@
 
 <p align="center">
   <a href="https://phishfree-delta.vercel.app"><strong>Open the site</strong></a>
+  <img src="https://img.shields.io/github/actions/workflow/status/samuelaberenika/phishfree/ci.yml?branch=main&label=CI" alt="CI status">
+  <img src="https://img.shields.io/badge/messages-105-1e1e1b?logoSize=auto" alt="105 practice messages">
+  <img src="https://img.shields.io/badge/terms-57-1e1e1b?logoSize=auto" alt="57 guide terms">
 </p>
 
 <p align="center">
@@ -40,6 +43,13 @@
 <img src="docs/screenshots/results.png" width="70%" alt="Results page"> <img src="docs/screenshots/mobile.png" width="26%" alt="A round on a phone">
 </details>
 
+## What's inside
+
+- **105 messages** across seven topics and three levels, from obvious ones to ones that only give themselves away in the details.
+- **57 terms** in the field guide, with a quiz and a lookup that finds the domain inside an address.
+- **A link checker** that shows where a button really goes, so a familiar brand name proves nothing.
+- **A sign-in comparison** that tests passwords, text codes, authenticator apps, passkeys and security keys against five attacks.
+
 ## Run it
 
 ```bash
@@ -50,6 +60,17 @@ npm run dev
 ```
 
 `npm test` checks the messages, scoring and address reader. `npm run build` writes the site to `dist/`.
+
+**Docker:**
+
+```bash
+docker build -t phishfree .
+docker run -p 8080:80 phishfree
+```
+
+The site is then on <http://localhost:8080>.
+
+**CI:** the GitHub Actions workflow runs the type check, the tests, the production build and a Docker build on every push and pull request.
 
 ## How it's organised
 
