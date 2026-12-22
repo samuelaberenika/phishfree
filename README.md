@@ -73,6 +73,7 @@ There is no account, server or tracking. Your best score, theme and checklist st
 
 - Components from [shadcn/ui](https://ui.shadcn.com), icons from [Hugeicons](https://hugeicons.com)
 - Sliding highlight adapted from [Motion Primitives](https://motion-primitives.com), also listed on [21st.dev](https://21st.dev)
+- People illustrations from [Humaaans](https://www.humaaans.com) by Pablo Stanley, CC0
 - Logo made with [LogoFast](https://logofa.st) from a [Lucide](https://lucide.dev) icon
 - Archivo and JetBrains Mono, both under the Open Font License
 - Reporting and passkey advice from the [NCSC](https://www.ncsc.gov.uk) and [GOV.UK](https://www.gov.uk/report-suspicious-emails-websites-phishing)

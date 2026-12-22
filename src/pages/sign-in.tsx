@@ -40,7 +40,7 @@ export default function SignIn() {
       <div className="mt-10 grid gap-4 lg:grid-cols-12">
         <div className="grid grid-cols-2 gap-2 lg:col-span-4 lg:grid-cols-1">
           {METHODS.map((x, i) => (
-            <button key={x.name} type="button" aria-pressed={i === active} onClick={() => setActive(i)} className={cn("press flex min-h-14 items-center gap-3 rounded-lg border bg-card px-4 py-2 text-left font-semibold hover:border-foreground", i === active && "border-foreground bg-foreground text-background")}>
+            <button key={x.name} type="button" aria-pressed={i === active} onClick={() => setActive(i)} className={cn("press flex min-h-14 items-center gap-3 rounded-lg border bg-card px-4 py-2 text-left font-semibold hover:border-foreground", i === active && "border-teal bg-teal text-ink")}>
               <Icon icon={x.icon} className="size-6 shrink-0" />{x.name}
             </button>
           ))}
