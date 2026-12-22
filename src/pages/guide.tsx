@@ -41,13 +41,13 @@ function TermQuiz() {
   const [score, setScore] = useState({ right: 0, asked: 0 })
   const choose = (t: Term) => { setPick(t); setScore({ right: score.right + Number(t === q.answer), asked: score.asked + 1 }) }
   return (
-    <section className="flex flex-col rounded-xl bg-foreground p-6 text-background lg:p-8">
+    <section className="flex flex-col rounded-xl bg-amber p-6 text-ink lg:p-8">
       <h2 className="text-2xl">Name that term</h2>
       <p className="mt-4 min-h-20 text-lg">{q.answer.short}</p>
       <div className="mt-4 grid gap-2 sm:grid-cols-2">
         {q.options.map((t) => (
           <button key={t.id} type="button" disabled={!!pick} onClick={() => choose(t)}
-            className={cn("press min-h-12 rounded-md border border-background/40 px-4 text-left font-medium enabled:hover:bg-background enabled:hover:text-foreground", pick && t !== q.answer && t !== pick && "opacity-50", pick && t === q.answer && "border-safe-soft bg-safe-soft text-safe", pick === t && t !== q.answer && "border-danger-soft bg-danger-soft text-danger")}>
+            className={cn("press min-h-12 rounded-md border border-ink/50 px-4 text-left font-medium enabled:hover:bg-ink enabled:hover:text-cream", pick && t !== q.answer && t !== pick && "opacity-50", pick && t === q.answer && "border-safe-soft bg-safe-soft text-safe", pick === t && t !== q.answer && "border-danger-soft bg-danger-soft text-danger")}>
             {t.term}{pick && t === q.answer && " (correct)"}
           </button>
         ))}
@@ -76,18 +76,18 @@ export default function Guide() {
       <div className="mt-14 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div className="flex flex-wrap gap-1">
           {FILTERS.map(([id, label]) => (
-            <button key={id} type="button" aria-pressed={group === id} onClick={() => setGroup(id)} className={cn("relative isolate min-h-11 rounded-md px-3.5 text-[15px] font-medium", group === id && "text-background")}>
-              {group === id && <SlidingHighlight id="filter" className="bg-foreground" />}{label}
+            <button key={id} type="button" aria-pressed={group === id} onClick={() => setGroup(id)} className={cn("relative isolate min-h-11 rounded-md px-3.5 text-[15px] font-medium", group === id && "text-ink")}>
+              {group === id && <SlidingHighlight id="filter" className="bg-teal" />}{label}
             </button>
           ))}
         </div>
         <Input type="search" aria-label="Search terms" placeholder="Try passkey or QR" value={query} onChange={(e) => setQuery(e.target.value)} className="h-11 md:w-72" />
       </div>
       {found.length === 0 && <p className="mt-10 text-lg">No terms match "{query}".</p>}
-      <div className="mt-6 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-6 grid gap-3 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
         {found.map((t) => (
           <article key={t.id} id={t.id} className="flex flex-col rounded-xl border bg-card p-6 target:border-foreground target:ring-2 target:ring-foreground">
-            <h3 className="text-xl">{t.term}</h3>
+            <h3 className="flex items-center gap-2.5 text-xl"><span className={cn("size-3 shrink-0 rounded-full", { attack: "bg-orange", defence: "bg-teal", tech: "bg-amber" }[t.group])} />{t.term}</h3>
             <p className="mt-2">{t.short}</p>
             <p className="mt-3 text-[15px] text-muted-foreground">Example: {t.example}</p>
             <p className="mt-auto pt-4 text-[15px] font-semibold">{t.act}</p>

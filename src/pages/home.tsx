@@ -1,7 +1,7 @@
 import { useState } from "react"
-import { FingerPrintIcon } from "@hugeicons/core-free-icons"
 import { Link } from "react-router"
 import { Icon } from "@/components/icon"
+import { People } from "@/components/people"
 import { MessageView } from "@/components/message-view"
 import { SlidingHighlight } from "@/components/sliding-highlight"
 import { Button } from "@/components/ui/button"
@@ -13,6 +13,7 @@ import { cn } from "@/lib/utils"
 
 const DEMO = ["bank-m-4", "deliv-h-2", "deliv-h-3"].map((id) => MESSAGES.find((m) => m.id === id)!)
 const FEATURED = ["passkey", "2fa", "authenticator-app", "quishing", "sim-swap", "push-fatigue", "clickfix", "aitm"]
+const FILL = ["bg-teal", "bg-peach", "bg-amber", "bg-cream", "bg-orange", "bg-teal", "bg-amber"]
 const SPAN = ["lg:col-span-3", "lg:col-span-3", "lg:col-span-2", "lg:col-span-2", "lg:col-span-2", "lg:col-span-2", "lg:col-span-4"]
 
 const REPORT = [
@@ -49,6 +50,7 @@ export default function Home() {
             <Button asChild size="lg"><Link to="/practice">Start a round</Link></Button>
             <Button asChild size="lg" variant="outline"><Link to="/guide">Learn the terms</Link></Button>
           </div>
+          <div className="mt-10 flex h-72 items-end justify-center rounded-xl bg-peach px-6 pt-6"><People n={1} className="h-full" /></div>
         </div>
         <div className="lg:col-span-7"><TryOne /></div>
       </section>
@@ -59,25 +61,25 @@ export default function Home() {
           {TOPICS.map((t, i) => {
             const { label, blurb, icon, tell } = TOPIC_INFO[t]
             return (
-              <Link key={t} to={`/practice?topic=${t}`} className={cn("press flex min-h-48 flex-col rounded-xl border bg-card p-6 hover:border-foreground", SPAN[i])}>
+              <Link key={t} to={`/practice?topic=${t}`} className={cn("press flex min-h-48 flex-col rounded-xl p-6 text-ink hover:brightness-105", SPAN[i], FILL[i])}>
                 <h3 className="flex items-center gap-2.5 text-xl"><Icon icon={icon} className="size-6" />{label}</h3>
-                <p className="mt-2 max-w-[44ch] text-muted-foreground">{blurb}</p>
-                <p className="mt-auto pt-6 font-mono text-sm break-all"><mark className="clue clue-bad">{tell}</mark></p>
+                <p className="mt-2 max-w-[44ch]">{blurb}</p>
+                <p className="mt-auto pt-6 font-mono text-sm break-all"><span className="inline-block rounded-md bg-ink px-3 py-1.5 text-cream">{tell}</span></p>
               </Link>
             )
           })}
         </div>
       </section>
 
-      <section className="mt-10 bg-foreground py-20 text-background">
+      <section className="mt-10 bg-teal py-20 text-ink">
         <div className="wrap grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <h2 className="text-4xl md:text-5xl">Learn the words attackers use</h2>
-            <p className="mt-5 max-w-[42ch] text-lg opacity-80">{TERMS.length} terms in plain English, from passkeys to push fatigue. Pick one.</p>
+            <p className="mt-5 max-w-[42ch] text-lg">{TERMS.length} terms in plain English, from passkeys to push fatigue. Pick one.</p>
             <div className="mt-8 flex flex-wrap gap-2">
               {FEATURED.map((id) => (
-                <button key={id} type="button" aria-pressed={id === termId} onClick={() => setTermId(id)} className={cn("relative isolate min-h-11 rounded-md border border-background/40 px-3.5 text-[15px] font-medium", id === termId && "text-foreground")}>
-                  {id === termId && <SlidingHighlight id="term" className="bg-background" />}
+                <button key={id} type="button" aria-pressed={id === termId} onClick={() => setTermId(id)} className={cn("relative isolate min-h-11 rounded-md border border-ink/50 px-3.5 text-[15px] font-medium", id === termId && "text-cream")}>
+                  {id === termId && <SlidingHighlight id="term" className="bg-ink" />}
                   {termById.get(id)!.term}
                 </button>
               ))}
@@ -96,7 +98,7 @@ export default function Home() {
       </section>
 
       <section className="wrap grid items-center gap-8 py-20 md:grid-cols-[auto_1fr_auto]">
-        <span className="grid size-24 place-items-center rounded-xl bg-safe-soft text-safe"><Icon icon={FingerPrintIcon} className="size-14" /></span>
+        <div className="flex h-64 w-full items-end justify-center rounded-xl bg-amber px-6 pt-5 md:w-96"><People n={2} className="h-full" /></div>
         <div>
           <h2 className="text-3xl md:text-4xl">A passkey won't work on a fake site</h2>
           <p className="mt-3 max-w-[58ch] text-lg text-muted-foreground">Codes can be tricked out of you. Compare six ways to sign in and see which attacks each one stops.</p>

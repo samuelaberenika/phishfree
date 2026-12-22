@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from "react"
 import { Download04Icon } from "@hugeicons/core-free-icons"
 import { useSearchParams } from "react-router"
 import { Icon } from "@/components/icon"
+import { People } from "@/components/people"
 import { MessageView } from "@/components/message-view"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { Button } from "@/components/ui/button"
@@ -10,7 +11,8 @@ import { LEVEL_INFO, TOPIC_INFO } from "@/data/topics"
 import { buildRound, judge, LEVELS, POINTS, readBest, saveBest, summarise, TOPICS, type Answer, type Level, type Message, type Topic, type Verdict } from "@/lib/game"
 import { cn } from "@/lib/utils"
 
-const option = (on: boolean) => cn("press rounded-lg border bg-card p-4 text-left hover:border-foreground", on && "border-foreground bg-foreground text-background")
+const DOT = { easy: "bg-teal", medium: "bg-amber", hard: "bg-orange" }
+const option = (on: boolean) => cn("press rounded-lg border bg-card p-4 text-left hover:border-foreground", on && "border-teal bg-teal text-ink")
 
 export default function Practice() {
   const [params, setParams] = useSearchParams()
@@ -51,10 +53,11 @@ export default function Practice() {
   }, [choose, next])
 
   if (!round.length) return (
-    <div className="wrap max-w-4xl py-12 md:py-16">
+    <div className="wrap grid items-start gap-10 py-12 lg:grid-cols-[1fr_30%]">
+    <div>
       <h1 className="text-4xl md:text-5xl">Set up your round</h1>
       <h2 className="mt-10 mb-4 text-xl">Topic</h2>
-      <div className="grid gap-2.5 sm:grid-cols-2">
+      <div className="grid gap-2.5 sm:grid-cols-2 xl:grid-cols-4">
         <button type="button" aria-pressed={!topic} className={option(!topic)} onClick={() => setParams({})}>
           <span className="font-semibold">Everything</span><span className="block text-sm opacity-80">Ten messages, all topics mixed.</span>
         </button>
@@ -69,7 +72,7 @@ export default function Practice() {
       <div className="grid gap-2.5 sm:grid-cols-3">
         {LEVELS.map((l) => (
           <button key={l} type="button" aria-pressed={level === l} className={option(level === l)} onClick={() => setLevel(l)}>
-            <span className="font-semibold">{LEVEL_INFO[l].label}</span>
+            <span className="flex items-center gap-2 font-semibold"><span className={cn("size-3 rounded-full border border-ink", DOT[l])} />{LEVEL_INFO[l].label}</span>
             <span className="block text-sm opacity-80">{LEVEL_INFO[l].blurb} {POINTS[l]} points each.</span>
           </button>
         ))}
@@ -78,6 +81,8 @@ export default function Practice() {
         <Button size="lg" onClick={start}>Start</Button>
         {readBest() > 0 && <p className="text-muted-foreground">Best score: {readBest()}</p>}
       </div>
+    </div>
+      <div className="hidden h-[30rem] items-end justify-center rounded-xl bg-peach px-6 pt-8 lg:sticky lg:top-28 lg:flex"><People n={3} className="h-full" /></div>
     </div>
   )
 
@@ -109,7 +114,8 @@ export default function Practice() {
     URL.revokeObjectURL(url)
   }
   return (
-    <div className="wrap max-w-4xl py-12 md:py-16">
+    <div className="wrap py-12">
+      <div className="mb-8 flex h-56 items-end justify-center rounded-xl bg-teal px-6 pt-5"><People n={4} className="h-full" /></div>
       <h1 className="text-4xl md:text-6xl">{s.correct} of {s.total} right</h1>
       <p className="mt-4 text-lg text-muted-foreground">
         {s.score} points{record ? ", a new best" : ""}. {s.missed ? `${s.missed} phishing got past you.` : "No phishing got past you."} {s.falseAlarms ? `${s.falseAlarms} real flagged as fake.` : ""}
