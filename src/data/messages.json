@@ -1,0 +1,2500 @@
+[
+ {
+  "id": "corp-e-1",
+  "topic": "corporate",
+  "level": "easy",
+  "channel": "email",
+  "name": "IT Support",
+  "from": "it-support@c0mpany-helpdesk.com",
+  "subject": "URGENT: Your account will be suspended in 24 hours",
+  "body": "Dear Valued Employee,\n\nWe have detected suspicious activity on your corporate account. Your access will be SUSPENDED within 24 hours unless you verify your credentials immediately.\n\nClick here to verify now: http://secure-login-verify.ru/corporate\n\nYou must enter your username, password, and employee ID to prevent suspension.\n\nThis is your FINAL WARNING. Do not ignore this message.\n\nIT Security Team",
+  "phish": true,
+  "why": "Multiple red flags: the domain \"c0mpany-helpdesk.com\" uses a zero instead of the letter \"o\" (typosquatting). The link goes to a .ru domain. Requests for your username, password, AND employee ID together is excessive harvesting. Legitimate IT departments never demand credentials by email, they use authenticated portals.",
+  "flags": [
+   [
+    "c0mpany-helpdesk.com",
+    "typosquatting"
+   ],
+   [
+    "http://secure-login-verify.ru/corporate",
+    "lookalike-domain"
+   ],
+   [
+    "username, password, and employee ID",
+    "credential-harvesting"
+   ],
+   [
+    "FINAL WARNING",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "corp-e-2",
+  "topic": "corporate",
+  "level": "easy",
+  "channel": "email",
+  "name": "HR Team",
+  "from": "hr@nexusgroup-corp.com",
+  "subject": "Office closure - Bank Holiday Monday",
+  "body": "Hi everyone,\n\nJust a reminder that the office will be closed this coming Monday, 26th May, in observance of the Bank Holiday.\n\nNormal working hours resume on Tuesday 27th May.\n\nIf you have any urgent queries over the weekend, please contact the on-call manager via the usual channels.\n\nHave a great long weekend!\n\nHR Team\nNexus Group",
+  "phish": false,
+  "why": "This is a safe, routine internal communication. It uses the company's legitimate domain, contains no links, makes no requests for credentials or personal data, and uses no urgency tactics. Generic but entirely appropriate for a company-wide announcement.",
+  "flags": [
+   [
+    "nexusgroup-corp.com",
+    "own-domain"
+   ],
+   [
+    "via the usual channels",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "corp-e-3",
+  "topic": "corporate",
+  "level": "easy",
+  "channel": "email",
+  "name": "Payroll",
+  "from": "payroll@payroll-processing-secure.net",
+  "subject": "Action Required: Update your bank details for salary payment",
+  "body": "Dear Employee,\n\nOur payroll system has been updated and we require all employees to re-enter their banking information to ensure your next salary payment is not delayed.\n\nPlease click the link below and submit your:\n- Sort code\n- Account number\n- Name as it appears on your bank card\n\nLINK: http://payroll-update.payroll-processing-secure.net/update\n\nFailure to update within 48 hours may result in delayed payment.\n\nPayroll Department",
+  "phish": true,
+  "why": "Classic payroll redirect scam. \"payroll-processing-secure.net\" is not a company domain, legitimate payroll communications come from your company's own domain. No real payroll system asks employees to submit bank details via an email link. The threat of delayed payment within 48 hours is a pressure tactic designed to make you act without thinking.",
+  "flags": [
+   [
+    "payroll-processing-secure.net",
+    "lookalike-domain"
+   ],
+   [
+    "Sort code",
+    "credential-harvesting"
+   ],
+   [
+    "within 48 hours",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "corp-e-4",
+  "topic": "corporate",
+  "level": "easy",
+  "channel": "email",
+  "name": "Zoom",
+  "from": "donotreply@zoom.us",
+  "subject": "Reminder: Team meeting starts in 15 minutes",
+  "body": "Meeting Reminder\n\nYour meeting starts in 15 minutes.\n\nTopic: Q4 Planning - Marketing Team\nTime: 10:00 AM BST\nDuration: 1 hour\n\nJoin Zoom Meeting:\nhttps://zoom.us/j/94523018764?pwd=YTBmNmI2ZXJ\n\nMeeting ID: 945 2301 8764\nPasscode: 847291\n\nZoom Video Communications, Inc.",
+  "phish": false,
+  "why": "Legitimate Zoom meeting reminder. The sender is @zoom.us (Zoom's real domain) and the meeting link goes to zoom.us directly. A meeting ID and passcode are provided, standard Zoom format. No requests for personal data, no urgency, no threats.",
+  "flags": [
+   [
+    "zoom.us",
+    "own-domain"
+   ],
+   [
+    "https://zoom.us/j/94523018764",
+    "own-domain"
+   ]
+  ]
+ },
+ {
+  "id": "corp-m-1",
+  "topic": "corporate",
+  "level": "medium",
+  "channel": "email",
+  "name": "Microsoft 365",
+  "from": "microsoft365@micros0ft-admin.com",
+  "subject": "Your Microsoft 365 licence expires today",
+  "body": "Dear User,\n\nYour Microsoft 365 Business subscription is due to expire today. To avoid disruption to your email, Teams, and OneDrive access, please renew immediately.\n\nRenew now: https://microsoft365-renew.micros0ft-admin.com/renew\n\nIf you do not renew within the next 4 hours, your mailbox will be placed in read-only mode and you will lose access to all Microsoft services.\n\nMicrosoft Licensing Team\nMicrosoft Corporation",
+  "phish": true,
+  "why": "Look carefully at the sender domain: \"micros0ft-admin.com\", the letter \"o\" in Microsoft has been replaced with the number zero. This is typosquatting. Microsoft communicates licensing renewals through your IT admin, not directly to individual employees. The 4-hour deadline is artificial pressure to stop you scrutinising the link.",
+  "flags": [
+   [
+    "micros0ft-admin.com",
+    "typosquatting"
+   ],
+   [
+    "within the next 4 hours",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "corp-m-2",
+  "topic": "corporate",
+  "level": "medium",
+  "channel": "email",
+  "name": "Slack",
+  "from": "noreply@slack.com",
+  "subject": "You have 3 unread messages in Slack",
+  "body": "Hi there,\n\nYou have 3 unread messages waiting for you in Slack.\n\nOpen the Slack app to view your messages and stay connected with your team.\n\nIf you no longer wish to receive these notifications, you can update your preferences in your Slack account settings under Notifications.\n\nThe Slack Team",
+  "phish": false,
+  "why": "Legitimate Slack digest notification. The sender is from the real slack.com domain. The email does not ask for credentials, contains no suspicious links, and provides a clear option to manage notification preferences. Slack sends exactly these types of unread message digest emails.",
+  "flags": [
+   [
+    "slack.com",
+    "own-domain"
+   ],
+   [
+    "Open the Slack app",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "corp-m-3",
+  "topic": "corporate",
+  "level": "medium",
+  "channel": "email",
+  "name": "James Harrison",
+  "from": "ceo.james.harrison@nexusgroup-corp.com",
+  "subject": "Confidential: Urgent wire transfer needed",
+  "body": "Hi,\n\nI'm currently in a board meeting and cannot take calls. I need you to process an urgent wire transfer of £24,800 to a new vendor before close of business today.\n\nThis is time-sensitive and must be kept confidential until the deal is announced next week. Please do not discuss with colleagues or finance.\n\nI'll explain everything in full when I'm out of the meeting. Can you confirm you can handle this?\n\nJames Harrison\nCEO, Nexus Group",
+  "phish": true,
+  "why": "This is a Business Email Compromise (BEC) or \"CEO fraud\" attack. The email address can be spoofed to appear legitimate. Key indicators: request for financial action via email without normal procurement channels, insistence on secrecy (\"don't discuss with finance\"), extreme urgency, and the sender being unavailable to call. Always verify large financial transfers directly by phone using a number you already know, never one provided in the email.",
+  "flags": [
+   [
+    "urgent wire transfer of £24,800",
+    "bec"
+   ],
+   [
+    "Please do not discuss with colleagues or finance",
+    "pretexting"
+   ],
+   [
+    "cannot take calls",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "corp-m-4",
+  "topic": "corporate",
+  "level": "medium",
+  "channel": "email",
+  "name": "Floor 3 Printer",
+  "from": "printer-admin@nexusgroup-corp.com",
+  "subject": "Scanned document from HP LaserJet Pro - Floor 3",
+  "body": "A document was scanned and sent to your email address.\n\nDevice: HP-LaserJet-M428fdn-Floor3\nScanned by: Reception\nPages: 3\nFile format: PDF\n\nSee attachment: SCAN_20251028_103421.pdf\n\nFor technical support, contact IT Helpdesk.\n\nNexus Group IT",
+  "phish": true,
+  "why": "Printer scan phishing is a sophisticated and increasingly common attack. Despite the email appearing to come from an internal corporate domain, the PDF attachment typically contains malware or a credential-harvesting link. Red flags: you weren't expecting a scan, it's generically \"from Reception\" with no context, and the filename is a standard auto-generated string. Always verify unexpected attachments by contacting the supposed sender directly, do not open them unprompted.",
+  "flags": [
+   [
+    "SCAN_20251028_103421.pdf",
+    "malicious-attachment"
+   ],
+   [
+    "printer-admin@nexusgroup-corp.com",
+    "spoofing"
+   ]
+  ]
+ },
+ {
+  "id": "corp-h-1",
+  "topic": "corporate",
+  "level": "hard",
+  "channel": "email",
+  "name": "DocuSign",
+  "from": "noreply@docusign.com",
+  "subject": "Document ready for signature: Q4 Supplier Agreement",
+  "body": "DocuSign\n\nA document has been sent to you for review and signature.\n\nDocument: Q4 Supplier Agreement - Nexus Group\nSent by: procurement@nexusgroup-corp.com\nMessage: \"Please review and sign at your earliest convenience.\"\n\n[[Review document|https://docusign-secure-review.pages.dev/d/8f21]]\n\nThis link will expire in 48 hours.\n\nQuestions? Visit our Help Center or contact support@docusign.com\n\nDocuSign - The Global Standard for eSignature",
+  "phish": true,
+  "why": "This looks extremely convincing, but \"REVIEW DOCUMENT\" links to a fake domain (docusign-secure-review.pages.dev) rather than the real app.docusign.com. Legitimate DocuSign signature request links always go to docusign.com or docusign.net, never a subdomain of another service. Always hover over links (or long-press on mobile) to see the actual destination URL before clicking anything in a DocuSign email.",
+  "flags": [
+   [
+    "docusign-secure-review.pages.dev",
+    "link-masking"
+   ],
+   [
+    "noreply@docusign.com",
+    "spoofing"
+   ]
+  ]
+ },
+ {
+  "id": "corp-h-2",
+  "topic": "corporate",
+  "level": "hard",
+  "channel": "email",
+  "name": "LinkedIn",
+  "from": "messages-noreply@linkedin.com",
+  "subject": "Someone from your company viewed your profile",
+  "body": "Hi,\n\nA recruiter from your organisation recently viewed your LinkedIn profile.\n\nSee who's looking:\n• Senior Recruiter at Nexus Group\n• Head of Talent Acquisition\n• 3 others from your extended network\n\nUpgrade to LinkedIn Premium to see the full list and track every visit.\n\nLinkedIn Career Alerts",
+  "phish": false,
+  "why": "Genuine LinkedIn notification. The sender is linkedin.com and it asks for nothing beyond a sales nudge to upgrade.",
+  "flags": [
+   [
+    "linkedin.com",
+    "own-domain"
+   ],
+   [
+    "viewed your LinkedIn profile",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "corp-h-3",
+  "topic": "corporate",
+  "level": "hard",
+  "channel": "email",
+  "name": "IT Helpdesk",
+  "from": "it.helpdesk@nexusgroup-corp.com",
+  "subject": "MFA platform migration - re-enrol your device this week",
+  "body": "Hi,\n\nAs part of our ongoing security improvements, we are migrating all employees to our new MFA platform by end of this week.\n\nTo complete the transition, please visit the IT portal and re-enrol your device:\n\nhttps://it-portal.nexusgroup-corp.com/mfa-enrolment\n\nYou will need your employee ID and your current authenticator app to complete the process. The steps take under 3 minutes.\n\nIf you have any issues, please raise a ticket via the helpdesk portal or contact us directly.\n\nIT Helpdesk\nNexus Group",
+  "phish": false,
+  "why": "Genuine. The sender and the portal link share the company's own domain, the deadline is days away, and there is a second route: raise a ticket. MFA messages are a favourite disguise, so opening the IT portal from your own bookmark is still the best habit.",
+  "flags": [
+   [
+    "nexusgroup-corp.com",
+    "own-domain"
+   ],
+   [
+    "raise a ticket via the helpdesk portal",
+    "second-route"
+   ]
+  ]
+ },
+ {
+  "id": "corp-h-4",
+  "topic": "corporate",
+  "level": "hard",
+  "channel": "email",
+  "name": "Workday",
+  "from": "benefits@workday.com",
+  "subject": "Open Enrolment: Update your benefits by 1st November",
+  "body": "Hi,\n\nYour company's annual benefits open enrolment period is now open. You have until 1st November to review and update your selections for the upcoming year.\n\nLog in to Workday to manage your benefits:\nhttps://wd3.myworkday.com/nexusgroup/login\n\nIf you miss this deadline, your current elections will automatically roll over for another year.\n\nQuestions? Contact your HR team at hr@nexusgroup-corp.com\n\nWorkday Benefits",
+  "phish": false,
+  "why": "Legitimate Workday benefits notification. The link goes to wd3.myworkday.com, the real Workday domain used by enterprise clients. It provides an alternative contact (your HR team at the company's domain), and the consequence of missing the deadline is a reasonable rollover, not a threat. This is how genuine enterprise HR software sends benefits reminders.",
+  "flags": [
+   [
+    "https://wd3.myworkday.com/nexusgroup/login",
+    "own-domain"
+   ],
+   [
+    "automatically roll over",
+    "no-rush"
+   ],
+   [
+    "Contact your HR team",
+    "second-route"
+   ]
+  ]
+ },
+ {
+  "id": "bank-e-1",
+  "topic": "bank",
+  "level": "easy",
+  "channel": "email",
+  "name": "Lloyds Bank",
+  "from": "security@lloyds-bank-alert.com",
+  "subject": "ALERT: Suspicious transaction detected on your account",
+  "body": "Dear Lloyds Bank Customer,\n\nWe have detected an unusual transaction of £1,247.00 on your account ending in 4421.\n\nTo prevent further unauthorised activity, your card has been temporarily frozen.\n\nTo unfreeze your account and verify this transaction, please click below immediately:\n\nhttp://lloyds-secure-verify.com/account-verify\n\nYou will need to enter your:\n• Internet Banking username\n• Full password\n• Memorable word\n• Card number\n\nLloyds Bank Security Team",
+  "phish": true,
+  "why": "Multiple clear phishing indicators: the domain \"lloyds-bank-alert.com\" is not Lloyds's official domain (lloydsbank.com). No real bank ever requests your full password, memorable word, AND card number simultaneously via email. The frozen account threat is a classic social engineering tactic to create panic and bypass critical thinking.",
+  "flags": [
+   [
+    "lloyds-bank-alert.com",
+    "lookalike-domain"
+   ],
+   [
+    "http://lloyds-secure-verify.com/account-verify",
+    "lookalike-domain"
+   ],
+   [
+    "Full password",
+    "credential-harvesting"
+   ],
+   [
+    "immediately",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "bank-e-2",
+  "topic": "bank",
+  "level": "easy",
+  "channel": "email",
+  "name": "Barclays",
+  "from": "statements@online.barclays.co.uk",
+  "subject": "Your October statement is ready",
+  "body": "Your October statement is ready to view.\n\nYou had 23 transactions this month.\n\nTo view your full statement, log in as usual at barclays.co.uk or through the Barclays app. Do not click any links in emails - always type the address directly.\n\nYou are receiving this because you opted in to paperless statements. You can change this preference in your account settings.\n\nBarclays Bank UK PLC",
+  "phish": false,
+  "why": "Legitimate bank notification. The sender domain is barclays.co.uk, no credentials are requested, and, notably, the email explicitly tells you to type the address directly rather than click a link. This is exactly how security-conscious banks communicate. The opt-out reminder is standard practice for paperless statements.",
+  "flags": [
+   [
+    "barclays.co.uk",
+    "own-domain"
+   ],
+   [
+    "always type the address directly",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "bank-e-3",
+  "topic": "bank",
+  "level": "easy",
+  "channel": "email",
+  "name": "HSBC UK",
+  "from": "alerts@payment-confirmation-hsbc.co.uk",
+  "subject": "Your HSBC account: immediate action required",
+  "body": "Dear HSBC Customer,\n\nYour account has been limited due to a failed identity verification check.\n\nTo avoid your account being permanently closed, you must complete re-verification within 12 hours.\n\nComplete Verification Now:\nhttp://hsbc-account-verify.payment-confirmation-hsbc.co.uk\n\nHSBC Customer Support",
+  "phish": true,
+  "why": "A subdomain attack, \"hsbc\" appears in the URL but is NOT the main domain. The actual domain is \"payment-confirmation-hsbc.co.uk\", not hsbc.co.uk. Phishers exploit the fact that people scan URLs quickly and see a familiar word. HSBC's genuine domain is hsbc.co.uk. The 12-hour deadline and permanent closure threat are panic-inducing pressure tactics.",
+  "flags": [
+   [
+    "payment-confirmation-hsbc.co.uk",
+    "lookalike-domain"
+   ],
+   [
+    "hsbc-account-verify.payment-confirmation-hsbc.co.uk",
+    "subdomain-trick"
+   ],
+   [
+    "within 12 hours",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "bank-m-1",
+  "topic": "bank",
+  "level": "medium",
+  "channel": "email",
+  "name": "Halifax",
+  "from": "fraud.protection@haliifax-bank.co.uk",
+  "subject": "Your account has been temporarily restricted",
+  "body": "Dear Customer,\n\nAs part of our commitment to keeping your money safe, we have temporarily restricted your Halifax account following a failed login attempt from an unrecognised device.\n\nTo restore full access, please verify your identity:\n\n[[Verify my account|https://haliifax-bank.co.uk/restore]]\n\nThis will take less than 2 minutes. You will need your online banking details and a one-time passcode sent to your registered mobile.\n\nHalifax Fraud Prevention Team\nHalifax - A Member of Lloyds Banking Group",
+  "phish": true,
+  "why": "Spot the typo in the domain: \"haliifax-bank.co.uk\" has a double \"i\", this is typosquatting designed to mimic Halifax's real domain (halifax-online.co.uk). The email looks professionally formatted and uses genuine branding, but the domain is the critical giveaway. Always check the full sender address carefully, especially the domain after the @ symbol.",
+  "flags": [
+   [
+    "haliifax-bank.co.uk",
+    "typosquatting"
+   ],
+   [
+    "one-time passcode",
+    "credential-harvesting"
+   ]
+  ]
+ },
+ {
+  "id": "bank-m-2",
+  "topic": "bank",
+  "level": "medium",
+  "channel": "email",
+  "name": "Monzo",
+  "from": "noreply@monzo.com",
+  "subject": "You sent £45.00 to Sarah Mitchell",
+  "body": "You sent £45.00\n\nTo: Sarah Mitchell\nReference: \"Dinner last week :)\"\n\nDate: 28 October 2025 at 19:32\n\nIf you didn't make this payment, open the Monzo app and tap \"Something wrong?\" on the transaction to report it immediately.\n\nMonzo Bank Limited is authorised by the Prudential Regulation Authority and regulated by the Financial Conduct Authority and the Prudential Regulation Authority.",
+  "phish": false,
+  "why": "Genuine Monzo payment confirmation. The sender is @monzo.com (Monzo's real domain), and the email contains specific transaction details a phisher wouldn't know (exact amount, recipient name, personalised reference, precise timestamp). Crucially, it directs you to the app, not a link in the email, if something is wrong.",
+  "flags": [
+   [
+    "monzo.com",
+    "own-domain"
+   ],
+   [
+    "open the Monzo app",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "bank-m-3",
+  "topic": "bank",
+  "level": "medium",
+  "channel": "email",
+  "name": "NatWest",
+  "from": "customer.services@natwest-secure.support",
+  "subject": "NatWest: Important update to your account security",
+  "body": "Dear NatWest customer,\n\nWe are writing to inform you that your online banking security settings require updating following recent changes to our systems.\n\nPlease complete the security update by 1st November to maintain uninterrupted access to your account.\n\n[[Update security settings|https://natwest-secure.support/update]]\n\nNatWest Customer Services\nNational Westminster Bank Plc",
+  "phish": true,
+  "why": "The sender domain \"natwest-secure.support\" is not NatWest's official domain (natwest.com). Phishers use words like \"secure\" and \"support\" in domain names to appear trustworthy. NatWest would send genuine communications from @natwest.com. This attack is more sophisticated because the email body is clean and professional, the domain is the only tell.",
+  "flags": [
+   [
+    "natwest-secure.support",
+    "lookalike-domain"
+   ],
+   [
+    "to maintain uninterrupted access",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "bank-h-1",
+  "topic": "bank",
+  "level": "hard",
+  "channel": "email",
+  "name": "Chase",
+  "from": "noreply@chase.com",
+  "subject": "Account notification: new payee added",
+  "body": "We added a new payee to your account.\n\nPayee name: T. Anderson\nSort code: 30-94-57\nDate added: 28 Oct 2025 at 11:14\n\nIf you authorised this change, no action is needed.\n\nIf you did not authorise this change, please call us immediately using the number on the back of your card.\n\nChase Bank UK",
+  "phish": false,
+  "why": "Genuine. There is nothing to click and nothing to fill in. It tells you what changed and points you to the number printed on your own card, which an attacker cannot swap.",
+  "flags": [
+   [
+    "chase.com",
+    "own-domain"
+   ],
+   [
+    "no action is needed",
+    "no-rush"
+   ],
+   [
+    "the number on the back of your card",
+    "second-route"
+   ]
+  ]
+ },
+ {
+  "id": "bank-h-2",
+  "topic": "bank",
+  "level": "hard",
+  "channel": "email",
+  "name": "Starling Bank",
+  "from": "security@starlingbank.com",
+  "subject": "Verify your identity to continue using Starling",
+  "body": "Hi,\n\nTo comply with updated FCA financial regulations, we need to verify your identity before 5th November 2025.\n\nThis is required for all Starling customers and takes less than 5 minutes.\n\n[[Start verification|https://starling-idcheck.web.app/start]]\n\nYou will need your passport or driving licence. This is a secure, encrypted process and your data will not be shared with third parties.\n\nIf you have already completed this, please disregard this email.\n\nStarling Bank Limited",
+  "phish": true,
+  "why": "Highly sophisticated attack, the sender appears to be from the real starlingbank.com domain (headers can be spoofed). However, Starling's actual ID verification is performed entirely within the app, never via an email link. The \"Start Verification\" link leads to a convincing but fake site. Any time a bank asks you to verify identity via an email link, go directly to the official app instead, never click the link.",
+  "flags": [
+   [
+    "starling-idcheck.web.app",
+    "link-masking"
+   ],
+   [
+    "security@starlingbank.com",
+    "spoofing"
+   ],
+   [
+    "passport or driving licence",
+    "credential-harvesting"
+   ]
+  ]
+ },
+ {
+  "id": "bank-h-3",
+  "topic": "bank",
+  "level": "hard",
+  "channel": "email",
+  "name": "Revolut",
+  "from": "no-reply@post.revolut.com",
+  "subject": "Your Revolut card was used in a new country",
+  "body": "Card used abroad\n\nYour Revolut card ending in 4829 was just used in Germany.\n\nAmount: €124.50\nMerchant: Rewe Group\nTime: 28 Oct 2025, 14:22 CET\n\nIf this was you, no action needed.\n\nIf this wasn't you, freeze your card instantly in the Revolut app under Cards → Freeze.\n\nRevolut Ltd",
+  "phish": false,
+  "why": "Legitimate Revolut transaction notification. Revolut does use the post.revolut.com subdomain for transactional emails. There are no links to click, it instructs you to use the Revolut app directly. Specific transaction details are provided (card last 4 digits, exact amount, merchant name, timestamp) that a phisher would not have access to.",
+  "flags": [
+   [
+    "revolut.com",
+    "own-domain"
+   ],
+   [
+    "in the Revolut app",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "social-e-1",
+  "topic": "social",
+  "level": "easy",
+  "channel": "email",
+  "name": "Instagram",
+  "from": "security@inst4gram-verify.com",
+  "subject": "Your Instagram account has been flagged for removal",
+  "body": "Dear Instagram User,\n\nYour account has been reported multiple times and is scheduled for permanent deletion within 24 hours due to repeated violations of our Community Guidelines.\n\nTo appeal this decision and protect your account, click the link IMMEDIATELY:\n\nhttp://instagram-account-recovery.inst4gram-verify.com/appeal\n\nIf you do not submit your appeal within 24 hours, your account and all content will be permanently deleted.\n\nInstagram Safety Team\nMeta Platforms",
+  "phish": true,
+  "why": "Obvious phishing: the domain is \"inst4gram-verify.com\", a fake that replaces the letter \"a\" with a \"4\". Instagram's real domain is instagram.com. Genuine account warnings come from @mail.instagram.com. The extreme urgency (\"IMMEDIATELY\", \"24 hours\", \"permanent deletion\") is a classic fear tactic designed to make you act without thinking.",
+  "flags": [
+   [
+    "inst4gram-verify.com",
+    "typosquatting"
+   ],
+   [
+    "instagram-account-recovery.inst4gram-verify.com",
+    "subdomain-trick"
+   ],
+   [
+    "permanent deletion within 24 hours",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "social-e-2",
+  "topic": "social",
+  "level": "easy",
+  "channel": "email",
+  "name": "X",
+  "from": "info@twitter.com",
+  "subject": "Welcome to X - Your account is ready",
+  "body": "Welcome to X!\n\nYour account @jsmith92 is ready to go.\n\nGet started by following some accounts or sharing your first post.\n\nIf you did not create this account, you can safely ignore this email - no action is needed.\n\nThe X Team",
+  "phish": false,
+  "why": "Standard and legitimate welcome email from X (Twitter). X still uses the twitter.com domain for system emails. The content is non-threatening, no credentials are requested, no suspicious links, and it includes a standard disclaimer for users who didn't create the account. Exactly what a legitimate welcome email looks like.",
+  "flags": [
+   [
+    "no action is needed",
+    "no-rush"
+   ],
+   [
+    "twitter.com",
+    "own-domain"
+   ]
+  ]
+ },
+ {
+  "id": "social-m-1",
+  "topic": "social",
+  "level": "medium",
+  "channel": "email",
+  "name": "Facebook",
+  "from": "no-reply@facebookmail.com",
+  "subject": "Unusual login attempt on your Facebook account",
+  "body": "Hi,\n\nWe noticed an unusual login attempt to your Facebook account from a device we don't recognise.\n\nLocation: Warsaw, Poland\nDevice: Windows PC\nTime: 28 Oct 2025, 03:14 AM\n\nIf this was you, no action is needed.\n\nIf this wasn't you, please secure your account right away:\n\n[[Secure my account|https://facebook-login-review.com/secure]]\n\nThe Facebook Team",
+  "phish": true,
+  "why": "This is a sophisticated attack, Facebook does legitimately send emails from facebookmail.com. However, the \"Secure My Account\" button links to a phishing site, not Facebook. The alarming overseas location is chosen to provoke a panicked reaction from UK users. If you receive a genuine login alert, go directly to facebook.com and check Security Settings, never follow a link in the email itself.",
+  "flags": [
+   [
+    "facebook-login-review.com",
+    "link-masking"
+   ],
+   [
+    "no-reply@facebookmail.com",
+    "spoofing"
+   ]
+  ]
+ },
+ {
+  "id": "social-m-2",
+  "topic": "social",
+  "level": "medium",
+  "channel": "email",
+  "name": "LinkedIn",
+  "from": "noreply@linkedin.com",
+  "subject": "James Cooper has accepted your connection request",
+  "body": "James Cooper accepted your invitation.\n\nJames Cooper\nSenior Software Engineer at Barclays\n\nYou're now connected. Start a conversation or see James's full profile.\n\n[[View profile|https://www.linkedin.com/in/james-cooper]]\n\nLinkedIn Corp., 1000 W Maude Avenue, Sunnyvale, CA 94085\n© 2025 LinkedIn Corporation. All rights reserved.",
+  "phish": false,
+  "why": "Legitimate LinkedIn connection notification. The sender is @linkedin.com (real domain), a specific named person is referenced, no personal data is requested, and the standard corporate footer with company address is included. LinkedIn sends these exact emails when connection requests are accepted.",
+  "flags": [
+   [
+    "linkedin.com",
+    "own-domain"
+   ],
+   [
+    "You're now connected",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "social-m-3",
+  "topic": "social",
+  "level": "medium",
+  "channel": "email",
+  "name": "TikTok Creator Fund",
+  "from": "support@tiktok-creator-fund.io",
+  "subject": "Congratulations! You qualify for the TikTok Creator Reward",
+  "body": "Hi Creator,\n\nYou have been selected to receive a Creator Reward of £500 based on your content engagement metrics this month.\n\nTo claim your reward, we need to verify your identity and payment information. Please complete the form within 48 hours:\n\n[[Claim your reward|https://tiktok-creator-fund.io/claim]]\n\nRequired information:\n• Full legal name\n• Date of birth\n• Bank account sort code and account number\n\nTikTok Creator Partnerships",
+  "phish": true,
+  "why": "TikTok's official domain is tiktok.com, not \"tiktok-creator-fund.io\". This email requests highly sensitive financial and personal data. Legitimate creator monetisation schemes do not ask for bank details via email links. The combination of an unexpected prize, tight deadline, and financial data request is a textbook scam pattern.",
+  "flags": [
+   [
+    "tiktok-creator-fund.io",
+    "lookalike-domain"
+   ],
+   [
+    "£500",
+    "advance-fee"
+   ],
+   [
+    "Bank account sort code and account number",
+    "credential-harvesting"
+   ]
+  ]
+ },
+ {
+  "id": "social-m-4",
+  "topic": "social",
+  "level": "medium",
+  "channel": "email",
+  "name": "Substack",
+  "from": "team@substack.com",
+  "subject": "Your free trial of Substack Pro ends in 3 days",
+  "body": "Hi,\n\nYour 30-day free trial of Substack Pro is ending soon.\n\nAfter your trial ends, you'll move to the free plan. You won't lose any subscribers or posts - you'll just lose access to Pro features like subscriber analytics and custom domain.\n\nTo keep Pro, update your payment method at substack.com/settings.\n\nThe Substack Team",
+  "phish": false,
+  "why": "Legitimate Substack trial expiration notice. The sender is @substack.com (real domain). Crucially, it directs you to substack.com/settings manually, not via a link in the email. It explains specific feature changes clearly and honestly, with no threats. This is how legitimate SaaS trial expiry emails should look.",
+  "flags": [
+   [
+    "substack.com",
+    "own-domain"
+   ],
+   [
+    "You won't lose any subscribers",
+    "no-rush"
+   ]
+  ]
+ },
+ {
+  "id": "social-h-1",
+  "topic": "social",
+  "level": "hard",
+  "channel": "email",
+  "name": "Instagram",
+  "from": "security@mail.instagram.com",
+  "subject": "Your Instagram password was changed",
+  "body": "Hi,\n\nThe password for your Instagram account was recently changed. If you made this change, no action is needed.\n\nIf you did not change your password, secure your account immediately using the link below:\n\n[[Undo password change|https://instagram.com-reset.help/undo]]\n\nThis link expires in 1 hour.\n\nThe Instagram Team",
+  "phish": true,
+  "why": "The sender address looks right, and sender addresses can be faked. The link is the giveaway: \"instagram.com-reset.help\" belongs to com-reset.help, not Instagram. Open the app yourself and check there.",
+  "flags": [
+   [
+    "instagram.com-reset.help",
+    "subdomain-trick"
+   ],
+   [
+    "expires in 1 hour",
+    "urgency"
+   ],
+   [
+    "security@mail.instagram.com",
+    "spoofing"
+   ]
+  ]
+ },
+ {
+  "id": "social-h-2",
+  "topic": "social",
+  "level": "hard",
+  "channel": "email",
+  "name": "YouTube",
+  "from": "noreply@youtube.com",
+  "subject": "Your YouTube channel has been approved for monetisation",
+  "body": "Great news!\n\nYour channel has met the YouTube Partner Programme requirements and is now eligible for monetisation.\n\nTo activate monetisation:\n1. Go to YouTube Studio\n2. Click Earn → Apply to YPP\n3. Review and accept the programme terms\n\nAccess YouTube Studio at studio.youtube.com\n\nThe YouTube Creator Support Team\nGoogle LLC",
+  "phish": false,
+  "why": "Legitimate YouTube monetisation notification. The sender is @youtube.com (real domain) and the instructions direct you to studio.youtube.com, not a link in the email. It's from Google LLC (correct parent company) and the guidance to navigate to the platform manually is a strong signal of a genuine email.",
+  "flags": [
+   [
+    "youtube.com",
+    "own-domain"
+   ],
+   [
+    "Go to YouTube Studio",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "social-h-3",
+  "topic": "social",
+  "level": "hard",
+  "channel": "email",
+  "name": "Discord",
+  "from": "noreply@discordapp.com",
+  "subject": "You've been gifted Discord Nitro - 1 month free",
+  "body": "You received a gift!\n\nA friend has gifted you 1 month of Discord Nitro.\n\nTo claim your gift, click below. This offer expires in 48 hours.\n\n[[Claim Nitro gift|https://discord-nitro-claim.gift/redeem]]\n\nDiscord Inc. · 444 De Haro Street, San Francisco, CA 94107",
+  "phish": true,
+  "why": "Discord does use discordapp.com for system emails, making this very convincing. However, the \"Claim Nitro Gift\" button links to a phishing site. Real Discord Nitro gifts appear as a notification directly inside the Discord app, you do not claim them through email links. The 48-hour expiry is artificial urgency. Always claim Discord gifts through the app, never via email.",
+  "flags": [
+   [
+    "discord-nitro-claim.gift",
+    "link-masking"
+   ],
+   [
+    "expires in 48 hours",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "acad-e-1",
+  "topic": "academic",
+  "level": "easy",
+  "channel": "email",
+  "name": "Student Services",
+  "from": "student.services@university-portal-login.com",
+  "subject": "URGENT: Your student portal access expires today",
+  "body": "Dear Student,\n\nYour access to the University Student Portal is set to expire TODAY at midnight. Thousands of students have already been locked out this week.\n\nTo retain access to your grades, timetable, and coursework submissions, you MUST update your credentials now:\n\nhttp://student-portal-reactivate.university-portal-login.com/login\n\nPlease enter your:\n- Student ID number\n- Current password\n- Date of birth\n- Emergency contact email\n\nStudent Services\nUniversity IT Department",
+  "phish": true,
+  "why": "No UK university uses a domain like \"university-portal-login.com\", real university portals use .ac.uk domains. Requesting student ID, password, date of birth, AND emergency contact simultaneously is extreme data harvesting. The fake \"thousands locked out\" claim is false social proof to make the threat feel real. Universities never require credential re-entry via email links.",
+  "flags": [
+   [
+    "university-portal-login.com",
+    "lookalike-domain"
+   ],
+   [
+    "Current password",
+    "credential-harvesting"
+   ],
+   [
+    "expire TODAY at midnight",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "acad-e-2",
+  "topic": "academic",
+  "level": "easy",
+  "channel": "email",
+  "name": "University Library",
+  "from": "library@plymouth.ac.uk",
+  "subject": "Library book due for return - Reminder",
+  "body": "Dear Student,\n\nThis is a reminder that the following item is due for return in 3 days:\n\nTitle: Introduction to Computer Networks (7th Ed.)\nAuthor: Forouzan, B.A.\nDue date: 31 October 2025\nLoan reference: PU-2025-091847\n\nYou can renew online via the Library Portal at plymouth.ac.uk/library, or return it to the main library desk.\n\nOverdue items incur a fine of 20p per day.\n\nUniversity of Plymouth Library",
+  "phish": false,
+  "why": "Legitimate library reminder from Plymouth University. The sender uses the university's real .ac.uk domain, specific book and loan reference information is included (which a phisher wouldn't have), no credentials are requested, and it directs you to the official university website. This is a routine administrative email.",
+  "flags": [
+   [
+    "plymouth.ac.uk",
+    "own-domain"
+   ],
+   [
+    "PU-2025-091847",
+    "known-detail"
+   ]
+  ]
+ },
+ {
+  "id": "acad-e-3",
+  "topic": "academic",
+  "level": "easy",
+  "channel": "email",
+  "name": "University IT",
+  "from": "it-helpdesk@university-uk-support.org",
+  "subject": "Your university email storage is 100% full",
+  "body": "Dear Student,\n\nYour university email account has reached its storage limit and you can no longer send or receive emails.\n\nTo increase your storage limit and prevent loss of important academic emails, please verify your account:\n\n[[Click here to verify|http://university-uk-support.org/verify]]\n\nYou must complete this within 12 hours or your account will be permanently suspended.\n\nIT Helpdesk",
+  "phish": true,
+  "why": "University IT departments use .ac.uk domains, not \"university-uk-support.org\". The vague \"CLICK HERE\" link hides a phishing URL. No IT department permanently suspends accounts over storage in 12 hours, they send automated alerts with self-service renewal options. Legitimate storage warnings come from official university domains with specific guidance, not panic-inducing ultimatums.",
+  "flags": [
+   [
+    "university-uk-support.org",
+    "lookalike-domain"
+   ],
+   [
+    "permanently suspended",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "acad-m-1",
+  "topic": "academic",
+  "level": "medium",
+  "channel": "email",
+  "name": "Turnitin",
+  "from": "noreply@turnitin.com",
+  "subject": "Your assignment has been received - COMP1004",
+  "body": "Your submission has been received.\n\nModule: COMP1004 - Computing Practice\nAssignment: Coursework 1\nSubmitted: 28 Oct 2025 at 23:47\nFile: PhishFree_Report.docx (1.2 MB)\n\nYou will receive your grade and feedback within 15 working days.\n\nPlease retain this email as confirmation of your submission.\n\nTurnitin",
+  "phish": false,
+  "why": "Genuine receipt. It comes from Turnitin's own domain, it matches something you just did (module, file name, time), and it asks for nothing.",
+  "flags": [
+   [
+    "turnitin.com",
+    "own-domain"
+   ],
+   [
+    "PhishFree_Report.docx",
+    "known-detail"
+   ]
+  ]
+ },
+ {
+  "id": "acad-m-2",
+  "topic": "academic",
+  "level": "medium",
+  "channel": "email",
+  "name": "Education Grant UK",
+  "from": "scholarships@education-grant-uk.com",
+  "subject": "You have been selected for a £3,500 student bursary",
+  "body": "Dear Student,\n\nFollowing a review of academic performance across participating UK universities, you have been selected to receive a non-repayable student bursary of £3,500.\n\nTo claim your award, please complete the short application within 72 hours:\n\n[[Claim your bursary|https://education-grant-uk.com/claim]]\n\nYou will need to provide:\n• Your Student ID\n• National Insurance number\n• Bank sort code and account number\n\nEducation Grant UK - Supporting Student Success",
+  "phish": true,
+  "why": "\"Education-grant-uk.com\" is not a government or university domain. Legitimate bursaries are administered through your university's official financial support office, never via unsolicited emails. Requesting your NI number and bank details as part of a surprise prize is financial fraud. Real bursaries never require bank details via email links.",
+  "flags": [
+   [
+    "education-grant-uk.com",
+    "lookalike-domain"
+   ],
+   [
+    "£3,500",
+    "advance-fee"
+   ],
+   [
+    "National Insurance number",
+    "credential-harvesting"
+   ]
+  ]
+ },
+ {
+  "id": "acad-m-3",
+  "topic": "academic",
+  "level": "medium",
+  "channel": "email",
+  "name": "Timetabling",
+  "from": "timetabling@plymouth.ac.uk",
+  "subject": "Timetable change: COMP1004 - Week 7",
+  "body": "Dear student,\n\nPlease note the following timetable change for Week 7 (4-8 November):\n\nModule: COMP1004 Computing Practice\nOriginal: Tuesday 5 Nov, 10:00-12:00, Room B402\nNew slot: Wednesday 6 Nov, 14:00-16:00, Room A201\n\nThis change is due to a room booking conflict. We apologise for any inconvenience.\n\nFor queries, please contact your module leader directly.\n\nTimetabling Office\nUniversity of Plymouth",
+  "phish": false,
+  "why": "Genuine timetable change from the university's own .ac.uk domain. It names the module, time and room, has no links, and sends questions to your module leader.",
+  "flags": [
+   [
+    "plymouth.ac.uk",
+    "own-domain"
+   ],
+   [
+    "contact your module leader directly",
+    "second-route"
+   ]
+  ]
+ },
+ {
+  "id": "acad-m-4",
+  "topic": "academic",
+  "level": "medium",
+  "channel": "email",
+  "name": "Canvas",
+  "from": "noreply@canvas-grades.net",
+  "subject": "Assignment feedback available: COMP1004 Coursework 1",
+  "body": "Your instructor has posted feedback on your submission.\n\nCourse: COMP1004 Computing Practice\nAssignment: Coursework 1\nGrade: 68/100\nFeedback posted by: Module leader\n\nLog in to Canvas at canvas-grades.net/login to view your full feedback and comments.\n\nCanvas by Instructure",
+  "phish": true,
+  "why": "The sender is \"canvas-grades.net\", a domain anyone could register. A real grade notice points to your university's own Canvas address. A specific mark is there to make you curious enough to log in on their page.",
+  "flags": [
+   [
+    "canvas-grades.net",
+    "lookalike-domain"
+   ],
+   [
+    "Log in to Canvas",
+    "credential-harvesting"
+   ]
+  ]
+ },
+ {
+  "id": "acad-h-1",
+  "topic": "academic",
+  "level": "hard",
+  "channel": "email",
+  "name": "UKRI",
+  "from": "research.funding@ukri.org",
+  "subject": "Invitation: UKRI Undergraduate Research Grant 2025",
+  "body": "Dear Student,\n\nWe are pleased to invite you to apply for the UKRI Undergraduate Research Grant 2025, offering funding of up to £5,000 for approved original research projects.\n\nYour department has nominated you based on your academic performance this year.\n\nTo begin your application, please log in using your university credentials via our secure portal:\n\n[[Access application portal|https://ukri-grants-portal.com/sso/login]]\n\nApplications close 15th November 2025.\n\nUK Research and Innovation (UKRI)\nPolaris House, Swindon, SN2 1FL",
+  "phish": true,
+  "why": "UKRI (ukri.org) is a real organisation, making this highly convincing. However, the \"Access Application Portal\" link leads to a credential harvesting site. The real UKRI grants portal is accessed at ukri.org/opportunity, never via an unsolicited email link. Critically, it asks you to log in with university credentials through an external link, which is always a red flag. Navigate to ukri.org directly to verify any opportunity.",
+  "flags": [
+   [
+    "ukri-grants-portal.com",
+    "link-masking"
+   ],
+   [
+    "university credentials",
+    "credential-harvesting"
+   ],
+   [
+    "nominated you",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "acad-h-2",
+  "topic": "academic",
+  "level": "hard",
+  "channel": "email",
+  "name": "Student Records",
+  "from": "student.records@plymouth.ac.uk",
+  "subject": "Your Academic Transcript - Requested Copy",
+  "body": "Dear Student,\n\nAs requested, please find your official academic transcript attached to this email.\n\nIf you did not request a transcript, please contact the Student Records office immediately at studentrecords@plymouth.ac.uk.\n\nStudent Records Office\nUniversity of Plymouth\nDrake Circus, Plymouth, PL4 8AA",
+  "phish": false,
+  "why": "Genuine, if you asked for a transcript. It comes from the university's .ac.uk domain and gives you an office to contact. If you had not requested one, leave the attachment closed and call the office first.",
+  "flags": [
+   [
+    "plymouth.ac.uk",
+    "own-domain"
+   ],
+   [
+    "As requested",
+    "known-detail"
+   ],
+   [
+    "contact the Student Records office",
+    "second-route"
+   ]
+  ]
+ },
+ {
+  "id": "acad-h-3",
+  "topic": "academic",
+  "level": "hard",
+  "channel": "email",
+  "name": "Digital Exams",
+  "from": "digital.exams@examinations.plymouth.ac.uk",
+  "subject": "Online exam instructions - December Assessment Period",
+  "body": "Dear Student,\n\nYour December examinations will be conducted online using the university's secure exam platform. Please read the following instructions carefully before your first exam.\n\nBefore your exam:\n• Download the Respondus LockDown Browser via the link in your Moodle course page (not from this email)\n• Complete the practice session available from 1st November\n• Ensure your photo ID is visible to the webcam at the start of each session\n\nFor technical issues on exam day, contact IT on: ithelp@plymouth.ac.uk\n\nAcademic Registry\nUniversity of Plymouth",
+  "phish": false,
+  "why": "Genuine. The sender sits under plymouth.ac.uk, and it tells you to download the exam browser from Moodle rather than from a link in the email.",
+  "flags": [
+   [
+    "plymouth.ac.uk",
+    "own-domain"
+   ],
+   [
+    "not from this email",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "acad-h-4",
+  "topic": "academic",
+  "level": "hard",
+  "channel": "email",
+  "name": "Turnitin",
+  "from": "plagiarism-detection@turnitin.com",
+  "subject": "Similarity report available: Final Year Project, Draft 1",
+  "body": "Your Turnitin report is ready.\n\nAssignment: Final Year Project - Draft 1\nSubmitted by: you\nSimilarity index: 12%\nDate processed: 28 Oct 2025\n\nTo view your full originality report, log in to Turnitin via your institution's learning management system (Moodle). Do not use links in emails.\n\nTurnitin - Empowering Academic Integrity",
+  "phish": false,
+  "why": "Genuine. It comes from turnitin.com and sends you to Moodle to read the report. No link, no deadline, no request for a password.",
+  "flags": [
+   [
+    "turnitin.com",
+    "own-domain"
+   ],
+   [
+    "Do not use links in emails",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "corp-e-5",
+  "topic": "corporate",
+  "level": "easy",
+  "channel": "email",
+  "name": "Amazon Gift Desk",
+  "from": "rewards@staff-giftcards-2u.com",
+  "subject": "Your boss picked you!!",
+  "body": "Hello dear,\n\nYour manager has asked me to collect 5 x £100 gift cards for the team today.\n\nBuy them at any shop, scratch off the back and reply with photos of the codes. You will be paid back Friday.\n\nPlease be quick, this is a surprise.\n\nThank you",
+  "phish": true,
+  "why": "Gift cards are cash that cannot be traced or refunded, which is why scammers ask for the codes. No employer buys them this way. The request also comes from a stranger's domain and asks you to keep it quiet.",
+  "flags": [
+   [
+    "staff-giftcards-2u.com",
+    "lookalike-domain"
+   ],
+   [
+    "reply with photos of the codes",
+    "advance-fee"
+   ],
+   [
+    "Please be quick, this is a surprise",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "corp-m-5",
+  "topic": "corporate",
+  "level": "medium",
+  "channel": "email",
+  "name": "Facilities",
+  "from": "facilities@nexusgroup-corp.com",
+  "subject": "Fire alarm test, Thursday 10:00",
+  "body": "Morning all,\n\nWe'll be testing the fire alarm this Thursday at 10:00. It will sound for about two minutes. You don't need to leave the building.\n\nIf it goes off at any other time, treat it as real.\n\nThanks,\nFacilities",
+  "phish": false,
+  "why": "Genuine. A routine notice from the company's own domain with no link, no attachment and nothing to hand over.",
+  "flags": [
+   [
+    "nexusgroup-corp.com",
+    "own-domain"
+   ],
+   [
+    "You don't need to leave the building",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "corp-h-5",
+  "topic": "corporate",
+  "level": "hard",
+  "channel": "email",
+  "name": "Priya Shah, Brightline Supplies",
+  "from": "accounts@brightline-supplies.co",
+  "subject": "Re: Invoice 20418, updated bank details",
+  "body": "Hi,\n\nFollowing on from invoice 20418 below, please note our bank has changed after our year-end audit. Could you use the new details for this payment and all future ones?\n\nSort code 04-00-75\nAccount 31926650\n\nThe amount and due date are unchanged. Happy to resend the invoice if that helps.\n\nKind regards,\nPriya\n\n> From: accounts@brightline-supplies.co.uk\n> Please find attached invoice 20418 for £6,240.00",
+  "phish": true,
+  "why": "Invoice fraud. The reply comes from brightline-supplies.co, while the quoted original is from .co.uk. Changing bank details mid-thread is the whole attack. Call the supplier on a number you already hold before paying.",
+  "flags": [
+   [
+    "accounts@brightline-supplies.co",
+    "typosquatting"
+   ],
+   [
+    "our bank has changed",
+    "bec"
+   ]
+  ]
+ },
+ {
+  "id": "bank-e-4",
+  "topic": "bank",
+  "level": "easy",
+  "channel": "email",
+  "name": "PayPal Service",
+  "from": "service@paypa1-resolution.com",
+  "subject": "You sent £699.99 to CryptoWorld",
+  "body": "Dear Costumer,\n\nYou sent a payment of £699.99 GBP to CryptoWorld Ltd.\n\nIf you did NOT make this payment, cancel within 1 hour:\n\n[[Cancel payment|http://paypa1-resolution.com/cancel]]\n\nYou will need your card number and PIN.\n\nPayPal",
+  "phish": true,
+  "why": "The \"l\" in the domain is a number 1. The message invents a big payment so that you rush to cancel it. No company needs your PIN to stop a payment.",
+  "flags": [
+   [
+    "paypa1-resolution.com",
+    "typosquatting"
+   ],
+   [
+    "Dear Costumer",
+    "generic-greeting"
+   ],
+   [
+    "within 1 hour",
+    "urgency"
+   ],
+   [
+    "card number and PIN",
+    "credential-harvesting"
+   ]
+  ]
+ },
+ {
+  "id": "bank-e-5",
+  "topic": "bank",
+  "level": "easy",
+  "channel": "email",
+  "name": "Nationwide",
+  "from": "noreply@nationwide.co.uk",
+  "subject": "Your new debit card is on its way",
+  "body": "Hello Amara,\n\nYour current debit card runs out next month, so we've posted a new one. It should arrive within 7 working days.\n\nYour PIN stays the same. Keep using your current card until the new one arrives.\n\nNationwide Building Society",
+  "phish": false,
+  "why": "Genuine. It uses your name and the real domain, tells you something useful, and asks for nothing. The PIN stays the same, so there is no form to fill in.",
+  "flags": [
+   [
+    "nationwide.co.uk",
+    "own-domain"
+   ],
+   [
+    "Your PIN stays the same",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "bank-m-4",
+  "topic": "bank",
+  "level": "medium",
+  "channel": "email",
+  "name": "Santander Alerts",
+  "from": "alerts@santander.co.uk.account-notice.com",
+  "subject": "A new device signed in",
+  "body": "Hello,\n\nA new device signed in to your online banking:\n\nDevice: iPhone 15\nPlace: Leeds\nTime: 08:41 today\n\nNot you? [[Block this device|https://santander.co.uk.account-notice.com/block]]\n\nSantander",
+  "phish": true,
+  "why": "Read the address from the right. The real domain is account-notice.com. \"santander.co.uk\" at the front is only a label the attacker added.",
+  "flags": [
+   [
+    "santander.co.uk.account-notice.com",
+    "subdomain-trick"
+   ],
+   [
+    "Not you?",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "bank-m-5",
+  "topic": "bank",
+  "level": "medium",
+  "channel": "email",
+  "name": "Monzo",
+  "from": "hello@monzo.com",
+  "subject": "We're changing how pots work",
+  "body": "Hi Tom,\n\nFrom 1 March you'll be able to share a pot with up to four people.\n\nYou don't need to do anything. Your pots and your money stay exactly as they are.\n\nOpen the app and tap Pots if you'd like to try it.\n\nThe Monzo team",
+  "phish": false,
+  "why": "Genuine product news. Real domain, no link, no deadline that costs you anything, and it sends you to the app.",
+  "flags": [
+   [
+    "monzo.com",
+    "own-domain"
+   ],
+   [
+    "You don't need to do anything",
+    "no-rush"
+   ]
+  ]
+ },
+ {
+  "id": "bank-h-4",
+  "topic": "bank",
+  "level": "hard",
+  "channel": "email",
+  "name": "Barclays Fraud Team",
+  "from": "fraud@barclays.co.uk",
+  "subject": "Following up on our call",
+  "body": "Dear Miss Okafor,\n\nThank you for speaking with our fraud team this morning. As agreed, your safe account is ready:\n\nSort code 20-45-18\nAccount 73310942\nReference SAFE-4471\n\nPlease move your balance today so we can close the compromised account. Do not mention the transfer to branch staff, as they are part of our investigation.\n\nBarclays Fraud Operations",
+  "phish": true,
+  "why": "The \"safe account\" scam. A bank never asks you to move money to protect it, and never tells you to hide something from its own staff. The caller set this up, and the sender address is faked. Hang up and call 159.",
+  "flags": [
+   [
+    "your safe account is ready",
+    "safe-account"
+   ],
+   [
+    "fraud@barclays.co.uk",
+    "spoofing"
+   ],
+   [
+    "Do not mention the transfer to branch staff",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "bank-h-5",
+  "topic": "bank",
+  "level": "hard",
+  "channel": "email",
+  "name": "American Express",
+  "from": "AmericanExpress@welcome.americanexpress.com",
+  "subject": "A charge of £212.40 needs your review",
+  "body": "Hello,\n\nWe noticed a charge that looks different from your usual spending:\n\nMerchant: Northline Rail\nAmount: £212.40\nCard ending: 1008\n\nIf you recognise it, there is nothing to do.\n\nIf you don't, sign in to the Amex app or call the number on the back of your card.\n\nAmerican Express",
+  "phish": false,
+  "why": "Genuine style of alert. The sender is a subdomain of americanexpress.com, the final part of the address, and it points to the app or the number on your card instead of a link.",
+  "flags": [
+   [
+    "americanexpress.com",
+    "own-domain"
+   ],
+   [
+    "the number on the back of your card",
+    "second-route"
+   ]
+  ]
+ },
+ {
+  "id": "social-e-3",
+  "topic": "social",
+  "level": "easy",
+  "channel": "email",
+  "name": "Snapchat Team",
+  "from": "support@snapchat-freepremium.xyz",
+  "subject": "U won 1 year FREE Snapchat+ !!!",
+  "body": "CONGRATS!!!\n\nYour account was chosen for 1 YEAR FREE Snapchat+.\n\n[[CLAIM NOW|http://snapchat-freepremium.xyz/login]]\n\nLog in with your Snapchat username and password to activate. Only 3 left!!!",
+  "phish": true,
+  "why": "A prize you never entered for, a countdown, and a login page on a random .xyz domain. The \"free year\" costs you your account.",
+  "flags": [
+   [
+    "snapchat-freepremium.xyz",
+    "lookalike-domain"
+   ],
+   [
+    "username and password",
+    "credential-harvesting"
+   ],
+   [
+    "Only 3 left",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "social-e-4",
+  "topic": "social",
+  "level": "easy",
+  "channel": "email",
+  "name": "Verified Badge Dept",
+  "from": "badge@meta-verified-team.info",
+  "subject": "Your blue tick is approved",
+  "body": "Hello,\n\nYour page is approved for the blue tick badge.\n\nPay the £4.99 processing fee and confirm your password to activate:\n\n[[Activate badge|http://meta-verified-team.info/pay]]\n\nOffer ends tonight.",
+  "phish": true,
+  "why": "Meta sells verification inside its own apps, never through an email from \"meta-verified-team.info\". A small fee gets your card details, and the password field gets your page.",
+  "flags": [
+   [
+    "meta-verified-team.info",
+    "lookalike-domain"
+   ],
+   [
+    "£4.99 processing fee",
+    "advance-fee"
+   ],
+   [
+    "confirm your password",
+    "credential-harvesting"
+   ],
+   [
+    "Offer ends tonight",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "social-e-5",
+  "topic": "social",
+  "level": "easy",
+  "channel": "email",
+  "name": "Pinterest",
+  "from": "recommendations@discover.pinterest.com",
+  "subject": "14 boards you might like",
+  "body": "Hi Jo,\n\nBecause you saved pins about small kitchens, here are some boards other people enjoyed:\n\nTiny kitchens\nOpen shelving\nTerrazzo and tile\n\nSee them next time you're in the app.",
+  "phish": false,
+  "why": "Genuine, if a bit needy. It is ordinary marketing from a pinterest.com subdomain that asks for nothing. Annoying is not the same as dangerous.",
+  "flags": [
+   [
+    "pinterest.com",
+    "own-domain"
+   ],
+   [
+    "next time you're in the app",
+    "no-rush"
+   ]
+  ]
+ },
+ {
+  "id": "social-m-5",
+  "topic": "social",
+  "level": "medium",
+  "channel": "email",
+  "name": "Meta Copyright Centre",
+  "from": "case-8841@business-appeals-meta.com",
+  "subject": "Copyright complaint against your page",
+  "body": "Hello,\n\nA rights holder has reported a video on your page. Under our policy the page will be unpublished in 48 hours unless you file an appeal.\n\n[[File an appeal|https://business-appeals-meta.com/case/8841]]\n\nPlease have your login details and two-factor code ready.\n\nMeta Copyright Centre",
+  "phish": true,
+  "why": "Real copyright notices show up inside your account. This one comes from a lookalike domain and tells you to have your two-factor code ready, which means someone is waiting to use it.",
+  "flags": [
+   [
+    "business-appeals-meta.com",
+    "lookalike-domain"
+   ],
+   [
+    "two-factor code",
+    "otp-theft"
+   ],
+   [
+    "unpublished in 48 hours",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "social-h-4",
+  "topic": "social",
+  "level": "hard",
+  "channel": "email",
+  "name": "Aisha from Lumen Studio",
+  "from": "aisha@lumenstudio.co",
+  "subject": "Paid collab for your channel",
+  "body": "Hi,\n\nI loved your last video on budget travel. We're launching a photo app and would like to sponsor one 60 second mention at £450.\n\nThe brief and contract are in the folder below. It's password protected, use LUMEN24.\n\n[[Campaign brief.zip|https://files-lumenstudio.top/brief.zip]]\n\nIf the numbers work, I can send payment this week.\n\nAisha",
+  "phish": true,
+  "why": "Creators get this one a lot. A password on a zip stops virus scanners looking inside, and these files often carry an infostealer that copies your logged-in sessions. The download also sits on a different domain from the sender.",
+  "flags": [
+   [
+    "files-lumenstudio.top",
+    "link-masking"
+   ],
+   [
+    "It's password protected",
+    "malicious-attachment"
+   ],
+   [
+    "Campaign brief.zip",
+    "infostealer"
+   ]
+  ]
+ },
+ {
+  "id": "social-h-5",
+  "topic": "social",
+  "level": "hard",
+  "channel": "email",
+  "name": "Google",
+  "from": "no-reply@accounts.google.com",
+  "subject": "Security alert: new sign-in on Windows",
+  "body": "A new sign-in on Windows\n\nWe noticed a new sign-in to your Google Account. If this was you, you don't need to do anything.\n\nIf not, we'll help you secure your account.\n\n[[Check activity|https://myaccount.google.com/notifications]]\n\nYou can also see security activity at myaccount.google.com/notifications",
+  "phish": false,
+  "why": "Genuine. The link and the written address match, and both end in google.com. The safest move is still to type the address yourself, because attackers copy this exact email.",
+  "flags": [
+   [
+    "accounts.google.com",
+    "own-domain"
+   ],
+   [
+    "https://myaccount.google.com/notifications",
+    "own-domain"
+   ],
+   [
+    "you don't need to do anything",
+    "no-rush"
+   ]
+  ]
+ },
+ {
+  "id": "acad-e-4",
+  "topic": "academic",
+  "level": "easy",
+  "channel": "email",
+  "name": "Exam Office",
+  "from": "exams@student-results-online.net",
+  "subject": "Your exam results are LOCKED",
+  "body": "Dear student,\n\nYour results are ready but LOCKED due to an unpaid £12 admin fee.\n\nPay now to see your grade:\n\n[[Unlock results|http://student-results-online.net/pay]]\n\nResults will be deleted after 24 hours.",
+  "phish": true,
+  "why": "Universities don't charge to show you a grade or delete results after a day. The domain isn't .ac.uk and the small fee is there to collect your card details.",
+  "flags": [
+   [
+    "student-results-online.net",
+    "lookalike-domain"
+   ],
+   [
+    "£12 admin fee",
+    "advance-fee"
+   ],
+   [
+    "deleted after 24 hours",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "acad-e-5",
+  "topic": "academic",
+  "level": "easy",
+  "channel": "email",
+  "name": "Students' Union",
+  "from": "hello@upsu.com",
+  "subject": "Welcome Back Fair this Wednesday",
+  "body": "Hi everyone,\n\nThe Welcome Back Fair is on Wednesday, 11:00 to 15:00, in the Students' Union.\n\nOver 60 societies will be there. No ticket needed, just turn up.\n\nSee you there,\nYour Students' Union",
+  "phish": false,
+  "why": "Genuine. It's an event notice with a time and place, no link and nothing to log in to. Unions often have their own domain, so if you're unsure, check it against the link on the university's website.",
+  "flags": [
+   [
+    "No ticket needed",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "acad-m-5",
+  "topic": "academic",
+  "level": "medium",
+  "channel": "email",
+  "name": "Prof. Helen Marsh",
+  "from": "prof.h.marsh.plymouth@gmail.com",
+  "subject": "Quick favour, are you free?",
+  "body": "Hi,\n\nAre you on campus? I'm stuck in a faculty meeting and need a student assistant for a paid research task, £350 a week, a few hours of remote admin.\n\nSend me your personal email and mobile number and I'll share the details. Please don't reply to my university address, it's playing up.\n\nProf. Helen Marsh",
+  "phish": true,
+  "why": "Job scam. A lecturer writing from Gmail and steering you away from the university address is the warning. These \"jobs\" usually end with you paying in a fake cheque or buying gift cards.",
+  "flags": [
+   [
+    "prof.h.marsh.plymouth@gmail.com",
+    "spoofing"
+   ],
+   [
+    "£350 a week",
+    "advance-fee"
+   ],
+   [
+    "Please don't reply to my university address",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "acad-h-5",
+  "topic": "academic",
+  "level": "hard",
+  "channel": "email",
+  "name": "IT Service Desk",
+  "from": "servicedesk@plymouth.ac.uk",
+  "subject": "Shared with you: Module_Marks_Final.xlsx",
+  "body": "A file has been shared with you.\n\nModule_Marks_Final.xlsx\nShared by: Programme Administration\n\n[[Open in OneDrive|https://plymouth-ac-uk.sharefile-login.com/auth]]\n\nThis link only works for the person who received this email.",
+  "phish": true,
+  "why": "The sender looks right because it is either faked or a hijacked student account. The link isn't: \"plymouth-ac-uk\" is written with hyphens and the real domain is sharefile-login.com.",
+  "flags": [
+   [
+    "plymouth-ac-uk.sharefile-login.com",
+    "subdomain-trick"
+   ],
+   [
+    "servicedesk@plymouth.ac.uk",
+    "spoofing"
+   ],
+   [
+    "Module_Marks_Final.xlsx",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-e-1",
+  "topic": "delivery",
+  "level": "easy",
+  "channel": "email",
+  "name": "Royal Mail",
+  "from": "parcel@royalmail-redelivery-fee.com",
+  "subject": "Your parcel is waiting",
+  "body": "Dear customer,\n\nWe could not deliver your parcel because £1.99 postage was not paid.\n\n[[Pay £1.99 now|http://royalmail-redelivery-fee.com/pay]]\n\nYour parcel will be returned to sender in 12 hours.",
+  "phish": true,
+  "why": "The fee is tiny on purpose, because you won't think twice. The page is there to take your card number. Check any real missed delivery with the tracking number on royalmail.com.",
+  "flags": [
+   [
+    "royalmail-redelivery-fee.com",
+    "lookalike-domain"
+   ],
+   [
+    "£1.99",
+    "advance-fee"
+   ],
+   [
+    "in 12 hours",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-e-2",
+  "topic": "delivery",
+  "level": "easy",
+  "channel": "email",
+  "name": "Amazon.co.uk",
+  "from": "auto-confirm@amazon.co.uk",
+  "subject": "Your order of \"USB-C cable, 2m\"",
+  "body": "Hello Dan,\n\nThanks for your order. We'll let you know when it's on its way.\n\nArriving: Friday\nOrder total: £7.49\nSent to: Home\n\nYou can see your order in Your Orders on the website or in the app.\n\nAmazon.co.uk",
+  "phish": false,
+  "why": "Genuine order confirmation. It matches something you bought, comes from amazon.co.uk and points to Your Orders. If you hadn't ordered it, you'd check in the app and not by replying.",
+  "flags": [
+   [
+    "amazon.co.uk",
+    "own-domain"
+   ],
+   [
+    "in the app",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-e-3",
+  "topic": "delivery",
+  "level": "easy",
+  "channel": "email",
+  "name": "iPhone Giveaway",
+  "from": "winner@parcel-prize-uk.shop",
+  "subject": "Unclaimed iPhone in our warehouse",
+  "body": "HELLO WINNER\n\nAn iPhone 17 addressed to YOU is unclaimed in our warehouse.\n\nPay £3 shipping to receive it today:\n\n[[Send my iPhone|http://parcel-prize-uk.shop/ship]]\n\nHurry, 2 people are viewing this item.",
+  "phish": true,
+  "why": "No warehouse gives away phones. You are paying £3 to hand over your card details, often with a hidden monthly charge.",
+  "flags": [
+   [
+    "parcel-prize-uk.shop",
+    "lookalike-domain"
+   ],
+   [
+    "Pay £3 shipping",
+    "advance-fee"
+   ],
+   [
+    "Hurry, 2 people are viewing this item",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-e-4",
+  "topic": "delivery",
+  "level": "easy",
+  "channel": "email",
+  "name": "DPD",
+  "from": "parcels@dpd-support-uk.info",
+  "subject": "Address problem with your parcel",
+  "body": "Dear Sir/Madam,\n\nThe house number on your parcel is missing.\n\nUpdate your address and card details here:\n\n[[Update address|http://dpd-support-uk.info/address]]\n\nDPD UK",
+  "phish": true,
+  "why": "An address fix never needs a card number. The greeting is generic, and dpd-support-uk.info is not DPD's site.",
+  "flags": [
+   [
+    "dpd-support-uk.info",
+    "lookalike-domain"
+   ],
+   [
+    "Dear Sir/Madam",
+    "generic-greeting"
+   ],
+   [
+    "card details",
+    "credential-harvesting"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-e-5",
+  "topic": "delivery",
+  "level": "easy",
+  "channel": "email",
+  "name": "John Lewis",
+  "from": "orders@johnlewis.com",
+  "subject": "Ready to collect",
+  "body": "Hello,\n\nYour order is ready to collect from the Exeter shop.\n\nBring your order number and some ID. We'll keep it for 7 days.\n\nJohn Lewis & Partners",
+  "phish": false,
+  "why": "Genuine. You were expecting it, the domain is right, there's no link, and the ID check happens in person at the shop.",
+  "flags": [
+   [
+    "johnlewis.com",
+    "own-domain"
+   ],
+   [
+    "We'll keep it for 7 days",
+    "no-rush"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-m-1",
+  "topic": "delivery",
+  "level": "medium",
+  "channel": "email",
+  "name": "Evri",
+  "from": "noreply@evri-reschedule.co.uk",
+  "subject": "We missed you today",
+  "body": "Hello,\n\nOur courier tried to deliver parcel H00F2A0081 at 13:12 but nobody was in.\n\nPick a new delivery day:\n\n[[Choose a day|https://evri-reschedule.co.uk/H00F2A0081]]\n\nA redelivery charge of £1.45 applies.\n\nEvri",
+  "phish": true,
+  "why": "The tracking number and time make it feel real. \"evri-reschedule.co.uk\" is not evri.com, though, and couriers don't charge you by email to try again.",
+  "flags": [
+   [
+    "evri-reschedule.co.uk",
+    "lookalike-domain"
+   ],
+   [
+    "redelivery charge of £1.45",
+    "advance-fee"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-m-2",
+  "topic": "delivery",
+  "level": "medium",
+  "channel": "email",
+  "name": "eBay",
+  "from": "ebay@ebay.co.uk",
+  "subject": "Your item has been posted",
+  "body": "Hi sam_r88,\n\nGood news. The seller has posted your item.\n\nItem: Vintage desk lamp\nPosted with: Royal Mail Tracked 48\n\nFollow it from My eBay > Purchases.\n\neBay",
+  "phish": false,
+  "why": "Genuine. It uses your username, which bulk scammers rarely have, and sends you to your own purchases page.",
+  "flags": [
+   [
+    "ebay.co.uk",
+    "own-domain"
+   ],
+   [
+    "sam_r88",
+    "known-detail"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-m-3",
+  "topic": "delivery",
+  "level": "medium",
+  "channel": "email",
+  "name": "Amazon Prime",
+  "from": "prime@amazon-membership-billing.com",
+  "subject": "Your Prime membership could not be renewed",
+  "body": "Hello,\n\nWe couldn't take the £95.00 for your annual Prime membership. Your benefits are on hold.\n\n[[Update payment method|https://amazon-membership-billing.com/payment]]\n\nIf we can't take payment by Sunday, your membership will end.\n\nAmazon Prime",
+  "phish": true,
+  "why": "The tone is calm and the layout is clean, so check the domain: amazon-membership-billing.com. Real membership problems show under Your Account when you open Amazon yourself.",
+  "flags": [
+   [
+    "amazon-membership-billing.com",
+    "lookalike-domain"
+   ],
+   [
+    "by Sunday, your membership will end",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-m-4",
+  "topic": "delivery",
+  "level": "medium",
+  "channel": "email",
+  "name": "Vinted Pay",
+  "from": "seller-pay@vinted-secure-checkout.com",
+  "subject": "Your item sold! Confirm to get paid",
+  "body": "Hi,\n\nYour item \"Dr. Martens 1460, size 6\" has sold for £55.00.\n\nThe buyer has paid. To release the money to your bank card, confirm your card number, expiry date and security code:\n\n[[Get paid|https://vinted-secure-checkout.com/receive]]\n\nVinted Pay",
+  "phish": true,
+  "why": "To receive money you never need to give a card security code. That number is only used to take payments. Marketplace messages belong inside the app.",
+  "flags": [
+   [
+    "vinted-secure-checkout.com",
+    "lookalike-domain"
+   ],
+   [
+    "card number, expiry date and security code",
+    "credential-harvesting"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-m-5",
+  "topic": "delivery",
+  "level": "medium",
+  "channel": "email",
+  "name": "Argos",
+  "from": "orders@argos.co.uk",
+  "subject": "Your refund is on its way",
+  "body": "Hello,\n\nWe've received your return and refunded £24.00 to the card you paid with.\n\nIt can take up to 5 working days to show up. You don't need to do anything.\n\nArgos",
+  "phish": false,
+  "why": "Genuine. Real refunds go back to the card you used, automatically. A message that asks for card details to pay you a refund is the scam version.",
+  "flags": [
+   [
+    "argos.co.uk",
+    "own-domain"
+   ],
+   [
+    "to the card you paid with",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-h-1",
+  "topic": "delivery",
+  "level": "hard",
+  "channel": "email",
+  "name": "DHL Express",
+  "from": "noreply@dhl.com",
+  "subject": "Customs charge due on shipment 4418 2093 76",
+  "body": "Dear customer,\n\nYour shipment from the United States is held for customs clearance.\n\nImport VAT: £18.62\nHandling: £11.00\nTotal: £29.62\n\n[[Pay customs charge|https://dhl.com.duty-payments.net/4418209376]]\n\nShipments not cleared within 5 days are returned to the sender.\n\nDHL Express",
+  "phish": true,
+  "why": "Customs charges are real, which makes this hard. Inspect the button: the domain is duty-payments.net, with dhl.com stuck on the front. Paste the tracking number into dhl.com yourself instead.",
+  "flags": [
+   [
+    "dhl.com.duty-payments.net",
+    "subdomain-trick"
+   ],
+   [
+    "noreply@dhl.com",
+    "spoofing"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-h-2",
+  "topic": "delivery",
+  "level": "hard",
+  "channel": "email",
+  "name": "DPD",
+  "from": "noreply@dpd.co.uk",
+  "subject": "Your parcel from ASOS arrives today, 13:05 to 14:05",
+  "body": "Hello,\n\nYour driver Marek will deliver your ASOS parcel today between 13:05 and 14:05.\n\nNot in? Change your delivery in the DPD app or at [[dpd.co.uk|https://www.dpd.co.uk/tracking]].\n\nDPD",
+  "phish": false,
+  "why": "Genuine. The label and the destination match, the domain is dpd.co.uk, there's no fee, and you were expecting an ASOS order.",
+  "flags": [
+   [
+    "https://www.dpd.co.uk/tracking",
+    "own-domain"
+   ],
+   [
+    "ASOS parcel",
+    "known-detail"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-h-3",
+  "topic": "delivery",
+  "level": "hard",
+  "channel": "email",
+  "name": "Apple",
+  "from": "no_reply@email.apple.com",
+  "subject": "Your receipt from Apple",
+  "body": "Receipt\n\nOrder ID: MX4T8KQ2LL\n\nCall of Duty: Mobile, 10,800 CP\nIn-App Purchase: £99.99\n\nIf you did not authorise this purchase, visit [[reportaproblem.apple.com|https://reportaproblem-apple.com/refund]].\n\nApple Distribution International",
+  "phish": true,
+  "why": "The text you see says reportaproblem.apple.com. The place it goes is reportaproblem-apple.com, with a hyphen instead of a dot, so it's a different website. The label on a link proves nothing.",
+  "flags": [
+   [
+    "https://reportaproblem-apple.com/refund",
+    "link-masking"
+   ],
+   [
+    "£99.99",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-h-4",
+  "topic": "delivery",
+  "level": "hard",
+  "channel": "email",
+  "name": "Shop Support",
+  "from": "help@shopify.com",
+  "subject": "Action needed: chargeback on order #1093",
+  "body": "Hi,\n\nA customer has disputed order #1093 for £148.00. You have 7 days to send evidence.\n\nView the dispute in your Shopify admin under Orders > #1093 > Dispute.\n\nIf you don't respond, the bank will decide with the information it has.\n\nShopify",
+  "phish": false,
+  "why": "Genuine style of notice. There is a deadline, but it's a reasonable one, and it sends you into your own admin with an exact path. A deadline alone doesn't make something phishing.",
+  "flags": [
+   [
+    "shopify.com",
+    "own-domain"
+   ],
+   [
+    "in your Shopify admin",
+    "no-link"
+   ],
+   [
+    "7 days",
+    "no-rush"
+   ]
+  ]
+ },
+ {
+  "id": "deliv-h-5",
+  "topic": "delivery",
+  "level": "hard",
+  "channel": "email",
+  "name": "Booking.com",
+  "from": "noreply@booking.com",
+  "subject": "Message from Hotel Avenida: card check needed",
+  "body": "You have a new message from Hotel Avenida:\n\n\"Dear guest, your card could not be verified by our system. To keep your booking 3381.552.907, please confirm it within 24 hours at the link below. The amount will be blocked, not charged.\"\n\n[[Confirm booking|https://booking.guest-verify-id.com/3381552907]]\n\nBooking.com",
+  "phish": true,
+  "why": "Criminals break into hotel accounts and message guests with real booking numbers, so the details are right. The link still goes to guest-verify-id.com. Pay only through the site you booked on, or call the hotel.",
+  "flags": [
+   [
+    "booking.guest-verify-id.com",
+    "subdomain-trick"
+   ],
+   [
+    "within 24 hours",
+    "urgency"
+   ],
+   [
+    "your card could not be verified",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "gov-e-1",
+  "topic": "government",
+  "level": "easy",
+  "channel": "email",
+  "name": "HMRC Refunds",
+  "from": "refund@hmrc-tax-rebate.org",
+  "subject": "You are owed £482.17",
+  "body": "Dear Tax Payer,\n\nAfter the last annual calculation you are owed a tax refund of £482.17.\n\nSubmit your card details to receive it:\n\n[[Claim refund|http://hmrc-tax-rebate.org/claim]]\n\nClaims close at midnight.",
+  "phish": true,
+  "why": "HMRC doesn't offer refunds by email, and government sites end in .gov.uk. A refund doesn't need your card number or a midnight deadline.",
+  "flags": [
+   [
+    "hmrc-tax-rebate.org",
+    "lookalike-domain"
+   ],
+   [
+    "Dear Tax Payer",
+    "generic-greeting"
+   ],
+   [
+    "card details",
+    "credential-harvesting"
+   ],
+   [
+    "midnight",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "gov-e-2",
+  "topic": "government",
+  "level": "easy",
+  "channel": "email",
+  "name": "GOV.UK",
+  "from": "noreply@notifications.service.gov.uk",
+  "subject": "Your library card application",
+  "body": "Hello,\n\nWe have your application for a library card. We'll post the card to your home address within 10 working days.\n\nYou don't need to do anything else.\n\nPlymouth City Council",
+  "phish": false,
+  "why": "Genuine. Councils and departments send email through GOV.UK Notify, which uses this address. It confirms something you asked for and wants nothing back.",
+  "flags": [
+   [
+    "notifications.service.gov.uk",
+    "own-domain"
+   ],
+   [
+    "You don't need to do anything else",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "gov-e-3",
+  "topic": "government",
+  "level": "easy",
+  "channel": "email",
+  "name": "DVLA",
+  "from": "support@dvla-vehicle-tax-check.com",
+  "subject": "Your vehicle is NOT TAXED",
+  "body": "FINAL NOTICE\n\nYour vehicle tax payment failed. You face a fine of £1,000.\n\nPay immediately to avoid prosecution:\n\n[[Pay vehicle tax|http://dvla-vehicle-tax-check.com/pay]]\n\nDVLA",
+  "phish": true,
+  "why": "A big fine and a big button. The site isn't on gov.uk. You can check any vehicle's tax for free at gov.uk/check-vehicle-tax.",
+  "flags": [
+   [
+    "dvla-vehicle-tax-check.com",
+    "lookalike-domain"
+   ],
+   [
+    "Pay immediately to avoid prosecution",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "gov-e-4",
+  "topic": "government",
+  "level": "easy",
+  "channel": "email",
+  "name": "Cost of Living Team",
+  "from": "payments@costofliving-grant.uk.com",
+  "subject": "£600 payment ready for you",
+  "body": "Hello,\n\nYou qualify for a £600 cost of living payment.\n\nReply with:\n- Full name\n- Date of birth\n- National Insurance number\n- Bank details\n\nPayments are first come, first served.",
+  "phish": true,
+  "why": "Support payments aren't first come, first served and you don't claim them by email. Your name, date of birth and National Insurance number together are enough to open accounts as you.",
+  "flags": [
+   [
+    "costofliving-grant.uk.com",
+    "lookalike-domain"
+   ],
+   [
+    "National Insurance number",
+    "identity-theft"
+   ],
+   [
+    "first come, first served",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "gov-e-5",
+  "topic": "government",
+  "level": "easy",
+  "channel": "email",
+  "name": "Electoral Services",
+  "from": "elections@plymouth.gov.uk",
+  "subject": "Check your voter registration",
+  "body": "Dear resident,\n\nWe're checking that our list of voters is right for your address. A letter is on its way with your household's details.\n\nIf everything in the letter is correct, you don't need to reply.\n\nElectoral Services\nPlymouth City Council",
+  "phish": false,
+  "why": "Genuine. It comes from a .gov.uk domain, tells you a letter is coming, and needs no action unless something is wrong.",
+  "flags": [
+   [
+    "plymouth.gov.uk",
+    "own-domain"
+   ],
+   [
+    "you don't need to reply",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "gov-m-1",
+  "topic": "government",
+  "level": "medium",
+  "channel": "email",
+  "name": "TV Licensing",
+  "from": "renewals@tv-licensing-renew.co.uk",
+  "subject": "Your TV Licence expires tomorrow",
+  "body": "Hello,\n\nWe couldn't take your latest Direct Debit, so your TV Licence ends tomorrow.\n\nSet up a new Direct Debit to stay covered:\n\n[[Renew licence|https://tv-licensing-renew.co.uk/renew]]\n\nWatching without a licence may lead to a fine of up to £1,000.\n\nTV Licensing",
+  "phish": true,
+  "why": "This scam has gone around for years. The domain has extra words: the real one is tvlicensing.co.uk. The threat is true in general, which is what makes it work.",
+  "flags": [
+   [
+    "tv-licensing-renew.co.uk",
+    "lookalike-domain"
+   ],
+   [
+    "ends tomorrow",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "gov-m-2",
+  "topic": "government",
+  "level": "medium",
+  "channel": "email",
+  "name": "HM Revenue & Customs",
+  "from": "no.reply@advice.hmrc.gov.uk",
+  "subject": "Help with your Self Assessment",
+  "body": "Dear customer,\n\nThe deadline for online tax returns is 31 January.\n\nYou can find guides, videos and webinars on GOV.UK by searching for \"Self Assessment help\".\n\nWe'll never ask for personal or payment details by email.\n\nHM Revenue & Customs",
+  "phish": false,
+  "why": "Genuine. The address ends in hmrc.gov.uk, it has no link, and it tells you what to search for. The date is a real public deadline.",
+  "flags": [
+   [
+    "hmrc.gov.uk",
+    "own-domain"
+   ],
+   [
+    "by searching for",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "gov-m-3",
+  "topic": "government",
+  "level": "medium",
+  "channel": "email",
+  "name": "Student Loans Company",
+  "from": "verify@slc-student-finance.com",
+  "subject": "Your next payment is on hold",
+  "body": "Hi,\n\nWe're reviewing accounts before the January payment. Yours needs a quick check of your bank details.\n\n[[Confirm details|https://slc-student-finance.com/confirm]]\n\nIf you don't confirm by Friday, your payment may arrive late.\n\nStudent Finance England",
+  "phish": true,
+  "why": "Timed for when loan payments land. Sign in to your account from gov.uk to see any real request. The Student Loans Company won't ask you to confirm bank details by email link.",
+  "flags": [
+   [
+    "slc-student-finance.com",
+    "lookalike-domain"
+   ],
+   [
+    "quick check of your bank details",
+    "credential-harvesting"
+   ],
+   [
+    "by Friday",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "gov-m-4",
+  "topic": "government",
+  "level": "medium",
+  "channel": "email",
+  "name": "UK Visas Compliance",
+  "from": "caseworker@ukvi-compliance-unit.com",
+  "subject": "Problem with your visa record",
+  "body": "Dear applicant,\n\nOur records show a problem with your visa. To avoid cancellation and removal from the UK you must pay a correction fee of £390 today.\n\nReply for payment instructions. Do not contact your university, as this may delay your case.\n\nUK Visas Compliance Unit",
+  "phish": true,
+  "why": "This targets international students by using fear. The Home Office writes from .gov.uk, doesn't sell \"corrections\", and would never tell you to avoid your university. Talk to your international student advice team.",
+  "flags": [
+   [
+    "ukvi-compliance-unit.com",
+    "lookalike-domain"
+   ],
+   [
+    "correction fee of £390 today",
+    "advance-fee"
+   ],
+   [
+    "Do not contact your university",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "gov-m-5",
+  "topic": "government",
+  "level": "medium",
+  "channel": "email",
+  "name": "NHS App",
+  "from": "noreply@notifications.service.gov.uk",
+  "subject": "You have a new message",
+  "body": "Hello,\n\nYou have a new message from your GP surgery.\n\nTo read it, open the NHS App and go to Messages.\n\nPlease don't reply to this email.",
+  "phish": false,
+  "why": "Genuine. It doesn't reveal anything medical and doesn't link anywhere. You open the app yourself.",
+  "flags": [
+   [
+    "notifications.service.gov.uk",
+    "own-domain"
+   ],
+   [
+    "open the NHS App",
+    "no-link"
+   ]
+  ]
+ },
+ {
+  "id": "gov-h-1",
+  "topic": "government",
+  "level": "hard",
+  "channel": "email",
+  "name": "GOV.UK",
+  "from": "noreply@notifications.service.gov.uk",
+  "subject": "Your Self Assessment account: unusual activity",
+  "body": "Hello,\n\nWe've noticed activity on your Self Assessment account that doesn't match your usual pattern.\n\nPlease sign in and check your repayment details.\n\n[[Sign in to HMRC|https://www.tax.service.gov.uk.signin-hmrc.com/account]]\n\nHM Revenue & Customs",
+  "phish": true,
+  "why": "Everything looks official, including a faked sender. Read the link right to left: the domain is signin-hmrc.com. A real one would end in service.gov.uk, followed straight away by a slash.",
+  "flags": [
+   [
+    "https://www.tax.service.gov.uk.signin-hmrc.com/account",
+    "subdomain-trick"
+   ],
+   [
+    "noreply@notifications.service.gov.uk",
+    "spoofing"
+   ]
+  ]
+ },
+ {
+  "id": "gov-h-2",
+  "topic": "government",
+  "level": "hard",
+  "channel": "email",
+  "name": "DVLA",
+  "from": "donotreply@vehicle-tax.service.gov.uk",
+  "subject": "Your vehicle tax is due",
+  "body": "Dear customer,\n\nYour vehicle tax runs out at the end of this month.\n\nYou can renew at [[gov.uk/vehicle-tax|https://www.gov.uk/vehicle-tax]] using the reference number in the reminder we've posted to you.\n\nDVLA",
+  "phish": false,
+  "why": "Genuine. The link goes to www.gov.uk and nothing comes between gov.uk and the slash. It also depends on a reference in a letter you'd have.",
+  "flags": [
+   [
+    "https://www.gov.uk/vehicle-tax",
+    "own-domain"
+   ],
+   [
+    "in the reminder we've posted to you",
+    "second-route"
+   ]
+  ]
+ },
+ {
+  "id": "gov-h-3",
+  "topic": "government",
+  "level": "hard",
+  "channel": "email",
+  "name": "Companies House",
+  "from": "webfiling@companieshouse.gov.uk",
+  "subject": "Confirmation statement overdue: 09184422",
+  "body": "Dear Director,\n\nThe confirmation statement for company 09184422 is overdue.\n\nFile now to avoid being struck off:\n\n[[File confirmation statement|https://companieshouse-webfiling.co/09184422]]\n\nYou will need your authentication code.\n\nCompanies House",
+  "phish": true,
+  "why": "Company numbers and filing dates are public, so anyone can write this convincingly. The button leaves gov.uk for a .co site that wants your authentication code, which lets someone change your directors.",
+  "flags": [
+   [
+    "companieshouse-webfiling.co",
+    "link-masking"
+   ],
+   [
+    "authentication code",
+    "credential-harvesting"
+   ],
+   [
+    "webfiling@companieshouse.gov.uk",
+    "spoofing"
+   ]
+  ]
+ },
+ {
+  "id": "gov-h-4",
+  "topic": "government",
+  "level": "hard",
+  "channel": "email",
+  "name": "Report Fraud Recovery",
+  "from": "recovery@reportfraud-casework.uk",
+  "subject": "Your lost funds have been traced",
+  "body": "Dear victim,\n\nWe refer to the fraud you reported last year. Officers have traced £2,310 of your money.\n\nTo release it, our partner solicitor must verify your identity and hold a refundable £150 bond.\n\nYour case officer will call you this afternoon.\n\nCase Recovery Unit",
+  "phish": true,
+  "why": "Recovery fraud. Criminals sell lists of past victims and come back pretending to help. No police service asks for money to return money.",
+  "flags": [
+   [
+    "reportfraud-casework.uk",
+    "lookalike-domain"
+   ],
+   [
+    "refundable £150 bond",
+    "advance-fee"
+   ],
+   [
+    "the fraud you reported last year",
+    "spear-phishing"
+   ]
+  ]
+ },
+ {
+  "id": "gov-h-5",
+  "topic": "government",
+  "level": "hard",
+  "channel": "email",
+  "name": "Passport Office",
+  "from": "noreply@notifications.service.gov.uk",
+  "subject": "We need a new photo for your application",
+  "body": "Hello,\n\nWe can't use the photo you sent with application PEX 418 220 9971 because there is a shadow behind your head.\n\nTo send a new one, sign in to your application from GOV.UK with your reference number.\n\nYou have 4 weeks to do this.\n\nHM Passport Office",
+  "phish": false,
+  "why": "Genuine. It gives a specific reason and your reference, allows four weeks, and has you start from GOV.UK. If you hadn't applied, you'd ignore it and lose nothing.",
+  "flags": [
+   [
+    "notifications.service.gov.uk",
+    "own-domain"
+   ],
+   [
+    "You have 4 weeks",
+    "no-rush"
+   ],
+   [
+    "PEX 418 220 9971",
+    "known-detail"
+   ]
+  ]
+ },
+ {
+  "id": "mob-e-1",
+  "topic": "mobile",
+  "level": "easy",
+  "channel": "sms",
+  "name": "+44 7911 555 018",
+  "from": "+44 7911 555 018",
+  "subject": null,
+  "body": "Royal Mail: your package has a £2.99 unpaid fee. Pay now or it will be destroyed: http://rm-parcel-fee.top/uk",
+  "phish": true,
+  "why": "A courier wouldn't text from a personal mobile number, use a .top link, or threaten to destroy your parcel. Forward it to 7726.",
+  "flags": [
+   [
+    "http://rm-parcel-fee.top/uk",
+    "smishing"
+   ],
+   [
+    "it will be destroyed",
+    "urgency"
+   ],
+   [
+    "£2.99",
+    "advance-fee"
+   ]
+  ]
+ },
+ {
+  "id": "mob-e-2",
+  "topic": "mobile",
+  "level": "easy",
+  "channel": "sms",
+  "name": "Smile Dental",
+  "from": "Smile Dental",
+  "subject": null,
+  "body": "Reminder: you have a check-up at Smile Dental on Tue 14 at 09:20. Call the practice if you need to change it.",
+  "phish": false,
+  "why": "Genuine. You know about the appointment, there's no link, and it asks you to call the practice, whose number you already have.",
+  "flags": [
+   [
+    "Call the practice",
+    "second-route"
+   ],
+   [
+    "Tue 14 at 09:20",
+    "known-detail"
+   ]
+  ]
+ },
+ {
+  "id": "mob-e-3",
+  "topic": "mobile",
+  "level": "easy",
+  "channel": "whatsapp",
+  "name": "Unknown number",
+  "from": "+44 7700 900 461",
+  "subject": null,
+  "body": "Hi mum its me, I dropped my phone in the toilet 😭 this is my new number. Can you send me £280 for rent? Il pay you back tomorrow, my bank app doesnt work on this phone",
+  "phish": true,
+  "why": "The \"Hi Mum\" scam. New number, broken phone, urgent bill. Call the old number, or ask something only your family would know.",
+  "flags": [
+   [
+    "this is my new number",
+    "pretexting"
+   ],
+   [
+    "£280 for rent",
+    "advance-fee"
+   ],
+   [
+    "my bank app doesnt work",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "mob-e-4",
+  "topic": "mobile",
+  "level": "easy",
+  "channel": "sms",
+  "name": "WINNER",
+  "from": "88210",
+  "subject": null,
+  "body": "CONGRATULATIONS! Your number won £5,000 in the Tesco draw. Claim before 6pm: http://tesco-winner.click/9921",
+  "phish": true,
+  "why": "You can't win a draw you didn't enter. The .click link leads to a form that collects your details.",
+  "flags": [
+   [
+    "http://tesco-winner.click/9921",
+    "smishing"
+   ],
+   [
+    "before 6pm",
+    "urgency"
+   ],
+   [
+    "£5,000",
+    "advance-fee"
+   ]
+  ]
+ },
+ {
+  "id": "mob-e-5",
+  "topic": "mobile",
+  "level": "easy",
+  "channel": "whatsapp",
+  "name": "Flat 12 group",
+  "from": "Flat 12 group",
+  "subject": null,
+  "body": "Bins go out tonight not tomorrow, bank holiday changes. Can whoever has the recycling key leave it on the hook please",
+  "phish": false,
+  "why": "Genuine. People you know, talking about something ordinary, asking for nothing private.",
+  "flags": [
+   [
+    "Bins go out tonight",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "mob-m-1",
+  "topic": "mobile",
+  "level": "medium",
+  "channel": "sms",
+  "name": "EVRl",
+  "from": "EVRl",
+  "subject": null,
+  "body": "EVRl: We attempted delivery today. Rebook within 24h to avoid return: https://evri.parcel-rebook.com",
+  "phish": true,
+  "why": "Look at the name: EVRl ends in a small L, not a capital i. The link's real domain is parcel-rebook.com.",
+  "flags": [
+   [
+    "EVRl",
+    "homograph"
+   ],
+   [
+    "evri.parcel-rebook.com",
+    "subdomain-trick"
+   ],
+   [
+    "within 24h",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "mob-m-2",
+  "topic": "mobile",
+  "level": "medium",
+  "channel": "sms",
+  "name": "NHS",
+  "from": "NHS",
+  "subject": null,
+  "body": "NHS: You can now book your flu vaccination. Search \"NHS flu vaccine\" or open the NHS App to find a time near you. It's free.",
+  "phish": false,
+  "why": "Genuine style. It tells you what to search for instead of giving a link, and it's free. NHS scams nearly always ask for a payment or card check.",
+  "flags": [
+   [
+    "open the NHS App",
+    "no-link"
+   ],
+   [
+    "It's free",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "mob-m-3",
+  "topic": "mobile",
+  "level": "medium",
+  "channel": "whatsapp",
+  "name": "Recruiter Emma",
+  "from": "+63 917 555 0144",
+  "subject": null,
+  "body": "Hello! I'm Emma from Indeed UK. We have a part-time online job, rating hotels for 60 minutes a day, £150 to £400 daily. No experience needed. Can I tell you more?",
+  "phish": true,
+  "why": "Task scam. The first few jobs pay out, then you have to deposit your own money to unlock more. Recruiters don't cold message from an overseas number with pay like that.",
+  "flags": [
+   [
+    "£150 to £400 daily",
+    "advance-fee"
+   ],
+   [
+    "+63 917 555 0144",
+    "spoofing"
+   ],
+   [
+    "I'm Emma from Indeed UK",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "mob-m-4",
+  "topic": "mobile",
+  "level": "medium",
+  "channel": "sms",
+  "name": "HSBC",
+  "from": "HSBC",
+  "subject": null,
+  "body": "HSBC: A payment of £640.00 to MR J COLE was requested on a new device. If this was NOT you visit: https://hsbc.cancel-payee.com",
+  "phish": true,
+  "why": "It can land in the same thread as real HSBC texts because a sender name can be faked. The domain is cancel-payee.com. Call 159 instead.",
+  "flags": [
+   [
+    "hsbc.cancel-payee.com",
+    "subdomain-trick"
+   ],
+   [
+    "HSBC",
+    "spoofing"
+   ],
+   [
+    "NOT you",
+    "urgency"
+   ]
+  ]
+ },
+ {
+  "id": "mob-m-5",
+  "topic": "mobile",
+  "level": "medium",
+  "channel": "sms",
+  "name": "Google",
+  "from": "Google",
+  "subject": null,
+  "body": "G-481920 is your Google verification code. Don't share it with anyone.",
+  "phish": false,
+  "why": "The text itself is genuine. If you didn't just try to sign in, someone else has your password, so change it. And if anyone asks you to read the code out, that person is the scam.",
+  "flags": [
+   [
+    "Don't share it with anyone",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "mob-h-1",
+  "topic": "mobile",
+  "level": "hard",
+  "channel": "whatsapp",
+  "name": "Sophie (course mate)",
+  "from": "Sophie (course mate)",
+  "subject": null,
+  "body": "heyy sorry to bother you, i accidentally sent my whatsapp code to your number 🙈 its 6 digits, can you send it to me quick? im locked out",
+  "phish": true,
+  "why": "Sophie's account has already been taken. The code is for your WhatsApp, and sending it hands over your account next. A code that arrives on your phone is only ever for you.",
+  "flags": [
+   [
+    "can you send it to me quick",
+    "otp-theft"
+   ],
+   [
+    "im locked out",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "mob-h-2",
+  "topic": "mobile",
+  "level": "hard",
+  "channel": "sms",
+  "name": "Barclays",
+  "from": "Barclays",
+  "subject": null,
+  "body": "Barclays: did you try to pay £89.99 to CURRYS on card ending 2207? Reply Y if yes or N if no. We'll never ask for your PIN or passcode.",
+  "phish": false,
+  "why": "Genuine style of fraud check. A Y or N gives nothing away and there's no link. If a call follows and asks for codes or a transfer, hang up and dial 159.",
+  "flags": [
+   [
+    "Reply Y if yes or N if no",
+    "no-ask"
+   ],
+   [
+    "We'll never ask for your PIN or passcode",
+    "no-ask"
+   ]
+  ]
+ },
+ {
+  "id": "mob-h-3",
+  "topic": "mobile",
+  "level": "hard",
+  "channel": "sms",
+  "name": "Plymouth Parking",
+  "from": "PCN-NOTICE",
+  "subject": null,
+  "body": "Parking charge PCN PL81940027 is unpaid. It rises from £35 to £70 at midnight. View photo evidence and pay: https://plymouth-gov.uk-pcn.com/PL81940027",
+  "phish": true,
+  "why": "\"plymouth-gov.uk-pcn.com\" is built to be misread as a council site. The domain is uk-pcn.com. A real penalty comes on your windscreen or by post.",
+  "flags": [
+   [
+    "plymouth-gov.uk-pcn.com",
+    "subdomain-trick"
+   ],
+   [
+    "at midnight",
+    "urgency"
+   ],
+   [
+    "View photo evidence",
+    "pretexting"
+   ]
+  ]
+ },
+ {
+  "id": "mob-h-4",
+  "topic": "mobile",
+  "level": "hard",
+  "channel": "sms",
+  "name": "O2",
+  "from": "O2",
+  "subject": null,
+  "body": "O2: We've had a request to move your number to a new SIM. If you didn't ask for this, call us free on 202 from your O2 phone straight away.",
+  "phish": false,
+  "why": "Genuine style, and one to act on. There's no link, and the short number only works from your own handset. If you didn't ask for it, this could be a SIM swap in progress.",
+  "flags": [
+   [
+    "call us free on 202",
+    "second-route"
+   ],
+   [
+    "If you didn't ask for this",
+    "sim-swap-warning"
+   ]
+  ]
+ },
+ {
+  "id": "mob-h-5",
+  "topic": "mobile",
+  "level": "hard",
+  "channel": "whatsapp",
+  "name": "Car park QR sticker",
+  "from": "Photo from Dev",
+  "subject": null,
+  "body": "parking at the seafront today, machine is broken but theres a sticker with a QR code to pay. it opened [[pay by phone|https://paybyphone-uk-parking.com/zone/4471]] and wants my card number. legit?",
+  "phish": true,
+  "why": "Stick-on QR codes are a common trick called quishing. The app is real, but this site isn't it. Open the parking app you already have and type the location code from the sign.",
+  "flags": [
+   [
+    "https://paybyphone-uk-parking.com/zone/4471",
+    "quishing"
+   ],
+   [
+    "a sticker with a QR code",
+    "quishing"
+   ]
+  ]
+ }
+]
